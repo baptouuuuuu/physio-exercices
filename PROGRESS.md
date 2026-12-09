@@ -4,15 +4,15 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 2/97 (2 %) | `░░░░░░░░░░░░░░░░░░░░` |
+| Images créées | 3/97 (3 %) | `█░░░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 2/97 (2 %) | `░░░░░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 3/97 (3 %) | `█░░░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
 | 1 | [Pendulaire d’épaule](templates/001-pendulaire-d-epaule.json) | ✅ | ✅ | ✅ |
 | 2 | [Glissé de bras sur table](templates/002-glisse-de-bras-sur-table.json) | ✅ | ✅ | ✅ |
-| 3 | [Marche des doigts au mur, flexion](templates/003-marche-des-doigts-au-mur-flexion.json) | ⬜ | ✅ | ⬜ |
+| 3 | [Marche des doigts au mur, flexion](templates/003-marche-des-doigts-au-mur-flexion.json) | ✅ | ✅ | ✅ |
 | 4 | [Marche des doigts au mur en diagonale](templates/004-marche-des-doigts-au-mur-en-diagonale.json) | ⬜ | ✅ | ⬜ |
 | 5 | [Flexion d’épaule aidée au bâton, allongé](templates/005-flexion-d-epaule-aidee-au-baton-allonge.json) | ⬜ | ✅ | ⬜ |
 | 6 | [Rotation externe aidée au bâton](templates/006-rotation-externe-aidee-au-baton.json) | ⬜ | ✅ | ⬜ |

@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 2,
+  "count": 3,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -61,6 +61,37 @@
             "images/flat/glisse-de-bras-sur-table-01.webp",
             "images/flat/glisse-de-bras-sur-table-02.webp",
             "images/flat/glisse-de-bras-sur-table-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "marche-des-doigts-au-mur-flexion",
+      "name_fr": "Marche des doigts au mur, flexion",
+      "name_en": "Wall Finger Walk (Forward)",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid",
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Placez-vous face au mur et faites avancer les doigts vers le haut jusqu’à une hauteur confortable, puis redescendez-les lentement.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Face the wall and walk your fingers upward to a comfortable height, then slowly walk them back down.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/marche-des-doigts-au-mur-flexion-01.webp",
+          "frames": [
+            "images/flat/marche-des-doigts-au-mur-flexion-01.webp",
+            "images/flat/marche-des-doigts-au-mur-flexion-02.webp",
+            "images/flat/marche-des-doigts-au-mur-flexion-03.webp"
           ]
         }
       }
