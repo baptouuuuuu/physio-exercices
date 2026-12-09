@@ -1,0 +1,39 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, copyFile, writeFile, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+test('build tracks pending and published entries without publishing incomplete templates', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'physio-build-'));
+  try {
+    await mkdir(join(dir, 'scripts'));
+    await mkdir(join(dir, 'templates'));
+    await mkdir(join(dir, 'images', 'flat'), { recursive: true });
+    await copyFile(new URL('../scripts/build.mjs', import.meta.url), join(dir, 'scripts/build.mjs'));
+    const template = number => ({
+      id: `test-${number}`, number, name_fr: `Exercice ${number}`, name_en: 'Exercise',
+      category: 'strength', body_part: 'shoulders', equipment: '',
+      primary_muscles: ['deltoid'], instructions_en: ['Move gently.'], instructions_fr: [],
+      images: { flat: { main: `images/flat/test-${number}-main.webp` } }, prompt: 'Prompt'
+    });
+    const incomplete = template(1);
+    incomplete.instructions_en = [];
+    for (const t of [incomplete, template(2)]) {
+      await writeFile(join(dir, 'templates', `${String(t.number).padStart(3, '0')}-${t.id}.json`), JSON.stringify(t));
+      await writeFile(join(dir, t.images.flat.main), 'image');
+    }
+    execFileSync(process.execPath, [join(dir, 'scripts/build.mjs')]);
+    const catalogue = JSON.parse(await readFile(join(dir, 'catalogue.json')));
+    const published = JSON.parse(await readFile(join(dir, 'exercises.json')));
+    assert.deepEqual(catalogue.map(e => [e.image_created, e.text_complete, e.published]), [[true, false, false], [true, true, true]]);
+    assert.equal(published.count, 1);
+    assert.equal(published.exercises[0].id, 'test-2');
+    assert.equal(published.exercises[0].prompt, undefined);
+    assert.equal(published.exercises[0].images.flat.main, 'images/flat/test-2-main.webp');
+    assert.match(await readFile(join(dir, 'PROGRESS.md'), 'utf8'), /Images créées \| 2\/2/);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});

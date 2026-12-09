@@ -1,7 +1,6 @@
-// Construit exercises.json (format RepDB) et PROGRESS.md à partir de templates/*.json.
+// Construit exercises.json, catalogue.json et PROGRESS.md à partir de templates/*.json.
 // Usage : node scripts/build.mjs
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
 
 const root = new URL('../', import.meta.url);
 const exists = path => access(new URL(path, root)).then(() => true, () => false);
@@ -30,11 +29,15 @@ await writeFile(new URL('exercises.json', root), JSON.stringify({
   name: 'Physio Exercices', schema_version: 3, count: published.length, exercises: published
 }, null, 2) + '\n');
 
+await writeFile(new URL('catalogue.json', root), JSON.stringify(rows.map(({ t, image, text }) => ({
+  ...t, image_created: image, text_complete: text, published: image && text
+})), null, 2) + '\n');
+
 const total = rows.length;
 const count = key => rows.filter(r => r[key]).length;
 const complete = published.length;
-const percent = n => Math.round((n / total) * 100);
-const bar = n => '█'.repeat(Math.round((n / total) * 20)).padEnd(20, '░');
+const percent = n => total ? Math.round((n / total) * 100) : 0;
+const bar = n => '█'.repeat(total ? Math.round((n / total) * 20) : 0).padEnd(20, '░');
 const mark = ok => ok ? '✅' : '⬜';
 const lines = [
   '# Avancement', '',

@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "pendulaire-d-epaule",
+    "number": 1,
+    "name_fr": "Pendulaire d’épaule",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pendulaire-d-epaule-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, buste penché, une main appuyée sur une table et l’autre bras relâché pendant librement.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "glisse-de-bras-sur-table",
+    "number": 2,
+    "name_fr": "Glissé de bras sur table",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/glisse-de-bras-sur-table-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis face à une table, bras tendu sur une serviette, main glissant vers l’avant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "marche-des-doigts-au-mur-flexion",
+    "number": 3,
+    "name_fr": "Marche des doigts au mur, flexion",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/marche-des-doigts-au-mur-flexion-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face à un mur, doigts d’une main remontant au-dessus de la tête, épaule détendue.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "marche-des-doigts-au-mur-en-diagonale",
+    "number": 4,
+    "name_fr": "Marche des doigts au mur en diagonale",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/marche-des-doigts-au-mur-en-diagonale-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de trois quarts face au mur, doigts au mur et bras levé en diagonale.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-d-epaule-aidee-au-baton-allonge",
+    "number": 5,
+    "name_fr": "Flexion d’épaule aidée au bâton, allongé",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-d-epaule-aidee-au-baton-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le dos, bâton tenu à deux mains et bras amenés au-dessus de la tête.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-externe-aidee-au-baton",
+    "number": 6,
+    "name_fr": "Rotation externe aidée au bâton",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-externe-aidee-au-baton-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé, coude fléchi contre le flanc, avant-bras guidé vers l’extérieur par un bâton tenu à deux mains.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-rotation-externe-d-epaule",
+    "number": 7,
+    "name_fr": "Isométrie de rotation externe d’épaule",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-rotation-externe-d-epaule-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, coude plié contre le flanc et dos de la main pressé contre le mur.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-rotation-interne-d-epaule",
+    "number": 8,
+    "name_fr": "Isométrie de rotation interne d’épaule",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-rotation-interne-d-epaule-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, coude plié contre le flanc et paume pressée contre le mur.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-flexion-d-epaule",
+    "number": 9,
+    "name_fr": "Isométrie de flexion d’épaule",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-flexion-d-epaule-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face à un mur, coude fléchi et poing pressé contre le mur devant l’épaule.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-abduction-d-epaule",
+    "number": 10,
+    "name_fr": "Isométrie d’abduction d’épaule",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-abduction-d-epaule-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil, bras le long du corps et face externe du bras poussant doucement contre un mur.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "placement-des-omoplates-debout",
+    "number": 11,
+    "name_fr": "Placement des omoplates debout",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/placement-des-omoplates-debout-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, épaules basses et omoplates légèrement rapprochées.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "poussee-du-dentele-anterieur-allonge",
+    "number": 12,
+    "name_fr": "Poussée du dentelé antérieur, allongé",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/poussee-du-dentele-anterieur-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le dos, bras tendu vers le plafond et omoplate légèrement décollée.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pompe-au-mur-avec-poussee-supplementaire",
+    "number": 13,
+    "name_fr": "Pompe au mur avec poussée supplémentaire",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pompe-au-mur-avec-poussee-supplementaire-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face au mur, mains à hauteur d’épaules, bras presque tendus et haut du dos légèrement arrondi.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "maintien-de-rotation-externe-d-epaule-avec-pas-de-recul",
+    "number": 14,
+    "name_fr": "Maintien de rotation externe d’épaule avec pas de recul",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/maintien-de-rotation-externe-d-epaule-avec-pas-de-recul-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude contre le flanc et avant-bras tourné vers l’extérieur, élastique tendu par un pas de recul.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-interne-d-epaule-avec-elastique",
+    "number": 15,
+    "name_fr": "Rotation interne d’épaule avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-interne-d-epaule-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude plié près du corps, avant-bras ramené vers le ventre contre un élastique.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "tirage-horizontal-assis-avec-elastique",
+    "number": 16,
+    "name_fr": "Tirage horizontal assis avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/tirage-horizontal-assis-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambes allongées, élastique tenu à deux mains, coudes tirés en arrière près du tronc.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "elevation-en-y-sur-le-ventre",
+    "number": 17,
+    "name_fr": "Élévation en Y sur le ventre",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/elevation-en-y-sur-le-ventre-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le ventre, bras tendus en Y au-dessus de la tête, pouces vers le haut.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "elevation-en-t-sur-le-ventre",
+    "number": 18,
+    "name_fr": "Élévation en T sur le ventre",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/elevation-en-t-sur-le-ventre-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le ventre, bras écartés en T et soulevés de quelques centimètres.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-externe-d-epaule-couche-sur-le-cote",
+    "number": 19,
+    "name_fr": "Rotation externe d’épaule couché sur le côté",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, coude plié contre le flanc et avant-bras supérieur levé vers le plafond.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-d-epaule-avec-elastique",
+    "number": 20,
+    "name_fr": "Extension d’épaule avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-d-epaule-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, bras tendu ramené vers l’arrière contre un élastique fixé devant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "ange-au-mur",
+    "number": 21,
+    "name_fr": "Ange au mur",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "shoulders",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/ange-au-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos au mur, coudes pliés en cactus, avant-bras et dos proches du mur.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "retraction-cervicale-du-menton",
+    "number": 22,
+    "name_fr": "Rétraction cervicale du menton",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/retraction-cervicale-du-menton-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil, tête droite et menton légèrement rentré vers l’arrière sans fléchir le cou.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-active-cervicale-assise",
+    "number": 23,
+    "name_fr": "Rotation active cervicale assise",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-active-cervicale-assise-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de trois quarts, épaules immobiles et tête tournée doucement sur le côté.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "inclinaison-laterale-cervicale-assise",
+    "number": 24,
+    "name_fr": "Inclinaison latérale cervicale assise",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/inclinaison-laterale-cervicale-assise-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, tête doucement inclinée vers une épaule, les deux épaules restant basses.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-flexion-cervicale",
+    "number": 25,
+    "name_fr": "Isométrie de flexion cervicale",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-flexion-cervicale-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de profil, main sur le front, tête immobile exerçant une légère poussée.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-extension-cervicale",
+    "number": 26,
+    "name_fr": "Isométrie d’extension cervicale",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-extension-cervicale-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de profil, mains derrière la tête, poussée légère vers l’arrière sans mouvement.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-inclinaison-laterale-cervicale",
+    "number": 27,
+    "name_fr": "Isométrie d’inclinaison latérale cervicale",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-inclinaison-laterale-cervicale-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de face, paume sur la tempe et tête maintenue droite.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-thoracique-sur-dossier",
+    "number": 28,
+    "name_fr": "Extension thoracique sur dossier",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-thoracique-sur-dossier-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis sur une chaise, haut du dos en extension sur le dossier, mains soutenant la tête.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-thoracique-en-ouverture-de-livre",
+    "number": 29,
+    "name_fr": "Rotation thoracique en ouverture de livre",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-thoracique-en-ouverture-de-livre-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, genoux fléchis superposés et bras supérieur ouvert vers l’arrière.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-thoracique-a-quatre-pattes",
+    "number": 30,
+    "name_fr": "Rotation thoracique à quatre pattes",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-thoracique-a-quatre-pattes-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, une main derrière la tête et coude ouvert vers le plafond.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-thoracique-assise",
+    "number": 31,
+    "name_fr": "Rotation thoracique assise",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-thoracique-assise-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, bras croisés et tronc doucement tourné sur le côté, bassin face à l’avant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "maintien-postural-contre-un-mur",
+    "number": 32,
+    "name_fr": "Maintien postural contre un mur",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "back",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/maintien-postural-contre-un-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos au mur, pieds légèrement avancés, tête et haut du dos alignés.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-flexion-du-poignet",
+    "number": 33,
+    "name_fr": "Isométrie de flexion du poignet",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-flexion-du-poignet-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table, paume vers le haut, autre main opposant une légère pression.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-extension-du-poignet",
+    "number": 34,
+    "name_fr": "Isométrie d’extension du poignet",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-extension-du-poignet-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras posé paume vers le bas, autre main sur le dos de la main travaillée.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-excentrique-du-poignet-avec-haltere",
+    "number": 35,
+    "name_fr": "Flexion excentrique du poignet avec haltère",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-excentrique-du-poignet-avec-haltere-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table paume vers le haut, poignet abaissant un haltère léger au bord de la table.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-excentrique-du-poignet-avec-haltere",
+    "number": 36,
+    "name_fr": "Extension excentrique du poignet avec haltère",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-excentrique-du-poignet-avec-haltere-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table paume vers le bas, poignet abaissant un haltère léger au bord de la table.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pronation-supination-de-l-avant-bras",
+    "number": 37,
+    "name_fr": "Pronation-supination de l’avant-bras",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pronation-supination-de-l-avant-bras-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, coude fléchi près du corps, avant-bras tourné paume vers le haut.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "deviation-radiale-et-ulnaire-du-poignet",
+    "number": 38,
+    "name_fr": "Déviation radiale et ulnaire du poignet",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/deviation-radiale-et-ulnaire-du-poignet-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table, main dépassant du bord et inclinée du côté du pouce.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "glissements-tendineux-des-doigts",
+    "number": 39,
+    "name_fr": "Glissements tendineux des doigts",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/glissements-tendineux-des-doigts-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main, doigts fléchis en crochet et poignet droit.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "opposition-du-pouce",
+    "number": 40,
+    "name_fr": "Opposition du pouce",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/opposition-du-pouce-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main, pouce touchant la pulpe de l’annulaire, paume ouverte.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "ecartement-des-doigts-avec-elastique",
+    "number": 41,
+    "name_fr": "Écartement des doigts avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/ecartement-des-doigts-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main, doigts écartés contre un petit élastique en boucle.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "prehension-douce-d-une-balle-souple",
+    "number": 42,
+    "name_fr": "Préhension douce d’une balle souple",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/prehension-douce-d-une-balle-souple-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main comprimant doucement une petite balle souple.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pince-laterale-isometrique",
+    "number": 43,
+    "name_fr": "Pince latérale isométrique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pince-laterale-isometrique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main tenant une carte souple entre le côté du pouce et l’index.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-de-flexion-du-coude",
+    "number": 44,
+    "name_fr": "Isométrie de flexion du coude",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-de-flexion-du-coude-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude fléchi près du corps, main opposée sur l’avant-bras pour résister.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-extension-du-coude",
+    "number": 45,
+    "name_fr": "Isométrie d’extension du coude",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-extension-du-coude-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude fléchi contre le flanc, autre main sous le poignet pour résister.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-du-coude-avec-elastique",
+    "number": 46,
+    "name_fr": "Flexion du coude avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-du-coude-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, pied bloquant un élastique, avant-bras remonté vers l’épaule et coude contre le flanc.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-du-coude-avec-elastique",
+    "number": 47,
+    "name_fr": "Extension du coude avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_arms",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-du-coude-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude contre le flanc, avant-bras tendu vers le bas contre un élastique.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "gainage-abdominal-doux-allonge",
+    "number": 48,
+    "name_fr": "Gainage abdominal doux, allongé",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/gainage-abdominal-doux-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, mains sur le bas-ventre et bassin immobile.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "bascule-du-bassin-allonge",
+    "number": 49,
+    "name_fr": "Bascule du bassin allongé",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/bascule-du-bassin-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin basculé pour aplatir doucement les lombaires.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "glisse-de-talon-avec-gainage",
+    "number": 50,
+    "name_fr": "Glissé de talon avec gainage",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/glisse-de-talon-avec-gainage-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, une jambe tendue au sol après un glissé de talon, bassin stable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "dead-bug-avec-mouvement-des-bras",
+    "number": 51,
+    "name_fr": "Dead bug avec mouvement des bras",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/dead-bug-avec-mouvement-des-bras-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, un bras tendu au-dessus de la tête et tronc stable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-d-un-bras-a-quatre-pattes",
+    "number": 52,
+    "name_fr": "Extension d’un bras à quatre pattes",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-d-un-bras-a-quatre-pattes-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, bras droit tendu devant, dos neutre et bassin stable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "recul-du-bassin-a-quatre-pattes",
+    "number": 53,
+    "name_fr": "Recul du bassin à quatre pattes",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/recul-du-bassin-a-quatre-pattes-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, bassin reculé vers les talons et bras tendus devant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pont-fessier-avec-gainage",
+    "number": 54,
+    "name_fr": "Pont fessier avec gainage",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pont-fessier-avec-gainage-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin soulevé et tronc aligné avec les cuisses.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "gainage-lateral-sur-les-genoux",
+    "number": 55,
+    "name_fr": "Gainage latéral sur les genoux",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/gainage-lateral-sur-les-genoux-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en appui sur un avant-bras et les genoux, bassin soulevé et corps aligné.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "gainage-abdominal-debout",
+    "number": 56,
+    "name_fr": "Gainage abdominal debout",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/gainage-abdominal-debout-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, mains sur le bas-ventre et côtes alignées sur le bassin.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "rotation-du-tronc-avec-elastique",
+    "number": 57,
+    "name_fr": "Rotation du tronc avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/rotation-du-tronc-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de côté, bras tendus tenant un élastique, tronc tourné et bassin stable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-lombaire-debout",
+    "number": 58,
+    "name_fr": "Extension lombaire debout",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-lombaire-debout-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, mains sur le bassin, tronc doucement incliné vers l’arrière et genoux détendus.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "balancement-des-genoux-allonge",
+    "number": 59,
+    "name_fr": "Balancement des genoux allongé",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "core",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/balancement-des-genoux-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis et rapprochés, inclinés doucement sur un côté.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "assis-debout-depuis-une-chaise",
+    "number": 60,
+    "name_fr": "Assis-debout depuis une chaise",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/assis-debout-depuis-une-chaise-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage se levant d’une chaise stable, pieds sous les genoux et tronc légèrement incliné.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "mini-flexion-de-genoux-avec-appui",
+    "number": 61,
+    "name_fr": "Mini-flexion de genoux avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/mini-flexion-de-genoux-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout tenant un support, genoux légèrement fléchis et alignés avec les pieds.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "montee-sur-marche-avec-appui",
+    "number": 62,
+    "name_fr": "Montée sur marche avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/montee-sur-marche-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage montant sur une marche basse, pied entier sur la marche et main proche d’un support.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "descente-controlee-de-marche-avec-appui",
+    "number": 63,
+    "name_fr": "Descente contrôlée de marche avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/descente-controlee-de-marche-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur une marche basse, genou d’appui fléchi et talon opposé descendant vers le sol.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "contraction-isometrique-du-quadriceps",
+    "number": 64,
+    "name_fr": "Contraction isométrique du quadriceps",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/contraction-isometrique-du-quadriceps-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé, jambe tendue, serviette roulée sous le genou et quadriceps contracté.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-courte-du-genou-sur-rouleau",
+    "number": 65,
+    "name_fr": "Extension courte du genou sur rouleau",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-courte-du-genou-sur-rouleau-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé, genou sur un rouleau, jambe presque tendue et talon soulevé.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-de-genou-assise",
+    "number": 66,
+    "name_fr": "Extension de genou assise",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-de-genou-assise-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis sur une chaise, dos droit et une jambe tendue devant à hauteur confortable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "glisse-du-talon-pour-plier-le-genou",
+    "number": 67,
+    "name_fr": "Glissé du talon pour plier le genou",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/glisse-du-talon-pour-plier-le-genou-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, un talon glissant vers la fesse et genou fléchi.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-extension-du-genou-assis",
+    "number": 68,
+    "name_fr": "Isométrie d’extension du genou assis",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-extension-du-genou-assis-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, genou fléchi, tibia poussant doucement contre l’autre pied sans déplacement.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-du-genou-debout",
+    "number": 69,
+    "name_fr": "Flexion du genou debout",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-du-genou-debout-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, un genou fléchi et talon rapproché de la fesse.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "maintien-au-mur-en-flexion-legere",
+    "number": 70,
+    "name_fr": "Maintien au mur en flexion légère",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/maintien-au-mur-en-flexion-legere-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage dos au mur en position assise haute, genoux modérément fléchis et pieds au sol.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "equilibre-unipodal-avec-appui",
+    "number": 71,
+    "name_fr": "Équilibre unipodal avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/equilibre-unipodal-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, en équilibre sur un pied, autre pied légèrement décollé.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "toucher-des-reperes-en-equilibre-unipodal",
+    "number": 72,
+    "name_fr": "Toucher des repères en équilibre unipodal",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/toucher-des-reperes-en-equilibre-unipodal-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en équilibre sur une jambe près d’un support, pied libre touchant un repère au sol devant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "abaissement-et-remontee-du-bassin-sur-marche",
+    "number": 73,
+    "name_fr": "Abaissement et remontée du bassin sur marche",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/abaissement-et-remontee-du-bassin-sur-marche-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de côté sur une marche basse, jambe d’appui tendue et bassin relevé du côté de la jambe libre.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-de-hanche-debout-avec-appui",
+    "number": 74,
+    "name_fr": "Extension de hanche debout avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-de-hanche-debout-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face à un support, jambe tendue légèrement en arrière et dos neutre.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-de-hanche-debout-avec-appui",
+    "number": 75,
+    "name_fr": "Flexion de hanche debout avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-de-hanche-debout-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout face à un support, genou fléchi soulevé devant à hauteur confortable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pression-d-un-coussin-entre-les-genoux",
+    "number": 76,
+    "name_fr": "Pression d’un coussin entre les genoux",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pression-d-un-coussin-entre-les-genoux-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis et coussin souple maintenu entre les genoux.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "etirement-fessier-en-figure-quatre",
+    "number": 77,
+    "name_fr": "Étirement fessier en figure quatre",
+    "name_en": "",
+    "category": "stretching",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/etirement-fessier-en-figure-quatre-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, cheville croisée sur la cuisse opposée en forme de quatre.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "etirement-du-flechisseur-de-hanche-a-genou",
+    "number": 78,
+    "name_fr": "Étirement du fléchisseur de hanche à genou",
+    "name_en": "",
+    "category": "stretching",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/etirement-du-flechisseur-de-hanche-a-genou-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en fente à genou, bassin doucement avancé, tronc droit et genou avant fléchi.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "etirement-des-ischio-jambiers-allonge",
+    "number": 79,
+    "name_fr": "Étirement des ischio-jambiers allongé",
+    "name_en": "",
+    "category": "stretching",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/etirement-des-ischio-jambiers-allonge-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, jambe levée avec l’aide d’une sangle, genou légèrement fléchi.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "coquillage-couche-sur-le-cote",
+    "number": 80,
+    "name_fr": "Coquillage couché sur le côté",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/coquillage-couche-sur-le-cote-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, pieds joints, genou supérieur ouvert et bassin stable.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "isometrie-d-abduction-de-hanche-contre-un-mur",
+    "number": 81,
+    "name_fr": "Isométrie d’abduction de hanche contre un mur",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/isometrie-d-abduction-de-hanche-contre-un-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, genou fléchi et face externe du genou appuyée contre le mur.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "extension-de-hanche-debout-avec-elastique",
+    "number": 82,
+    "name_fr": "Extension de hanche debout avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/extension-de-hanche-debout-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, boucle élastique aux chevilles et jambe tendue légèrement reculée.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "charniere-de-hanche-avec-contact-au-mur",
+    "number": 83,
+    "name_fr": "Charnière de hanche avec contact au mur",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/charniere-de-hanche-avec-contact-au-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos à un mur, hanches repoussées en arrière jusqu’au mur et dos neutre.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pas-lateral-avec-toucher-du-pied",
+    "number": 84,
+    "name_fr": "Pas latéral avec toucher du pied",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "upper_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pas-lateral-avec-toucher-du-pied-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout en pas latéral, pied d’appel posé et autre pied venant toucher à côté.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "pompes-de-cheville",
+    "number": 85,
+    "name_fr": "Pompes de cheville",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/pompes-de-cheville-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, jambe soutenue, pied ramené vers le tibia dans un mouvement de flexion de cheville.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "flexion-dorsale-de-cheville-avec-elastique",
+    "number": 86,
+    "name_fr": "Flexion dorsale de cheville avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/flexion-dorsale-de-cheville-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambe tendue, pied ramené vers le tibia contre un élastique fixé devant.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "eversion-de-cheville-avec-elastique",
+    "number": 87,
+    "name_fr": "Éversion de cheville avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/eversion-de-cheville-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, jambe soutenue et avant-pied tourné vers l’extérieur contre un élastique.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "inversion-de-cheville-avec-elastique",
+    "number": 88,
+    "name_fr": "Inversion de cheville avec élastique",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/inversion-de-cheville-avec-elastique-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, jambe soutenue et plante du pied tournée vers l’intérieur contre un élastique.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "elevation-des-mollets-debout-genoux-flechis",
+    "number": 89,
+    "name_fr": "Élévation des mollets debout, genoux fléchis",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/elevation-des-mollets-debout-genoux-flechis-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, genoux fléchis et talons soulevés sur la pointe des pieds.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "elevation-des-mollets-debout-avec-appui",
+    "number": 90,
+    "name_fr": "Élévation des mollets debout avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/elevation-des-mollets-debout-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout face à un support, monté sur la pointe des deux pieds, jambes tendues.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "releve-des-orteils-avec-appui-au-mur",
+    "number": 91,
+    "name_fr": "Relevé des orteils avec appui au mur",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/releve-des-orteils-avec-appui-au-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos proche du mur, talons au sol et avant des pieds soulevé.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "froissement-de-serviette-avec-les-orteils",
+    "number": 92,
+    "name_fr": "Froissement de serviette avec les orteils",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/froissement-de-serviette-avec-les-orteils-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé sur une serviette, orteils recroquevillés pour la ramener.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "exercice-du-pied-court",
+    "number": 93,
+    "name_fr": "Exercice du pied court",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/exercice-du-pied-court-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied au sol, voûte plantaire légèrement remontée et orteils détendus.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "ecartement-des-orteils",
+    "number": 94,
+    "name_fr": "Écartement des orteils",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/ecartement-des-orteils-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé au sol, orteils écartés sans soulever le pied.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "etirement-du-mollet-genou-tendu-au-mur",
+    "number": 95,
+    "name_fr": "Étirement du mollet genou tendu au mur",
+    "name_en": "",
+    "category": "stretching",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/etirement-du-mollet-genou-tendu-au-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face au mur en fente, jambe arrière tendue et talon maintenu au sol.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "etirement-du-soleaire-genou-flechi-au-mur",
+    "number": 96,
+    "name_fr": "Étirement du soléaire genou fléchi au mur",
+    "name_en": "",
+    "category": "stretching",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/etirement-du-soleaire-genou-flechi-au-mur-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face au mur en fente basse, genou arrière fléchi et talon arrière au sol.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  },
+  {
+    "id": "marche-en-tandem-avec-appui",
+    "number": 97,
+    "name_fr": "Marche en tandem avec appui",
+    "name_en": "",
+    "category": "strength",
+    "body_part": "lower_legs",
+    "equipment": "",
+    "primary_muscles": [],
+    "instructions_fr": [],
+    "instructions_en": [],
+    "images": {
+      "flat": {
+        "main": "images/flat/marche-en-tandem-avec-appui-main.webp"
+      }
+    },
+    "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage avançant en ligne, talon d’un pied juste devant les orteils de l’autre, main près d’un appui.",
+    "image_created": false,
+    "text_complete": false,
+    "published": false
+  }
+]

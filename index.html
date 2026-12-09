@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <link rel="icon" href="data:,">
+  <title>Physio Exercices — Bibliothèque</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✳</span> physio<span>exercices</span></a>
+    <a class="top-link" href="https://github.com/baptouuuuuu/physio-exercices">Voir le projet ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">UNE COLLECTION OUVERTE &amp; EN CONSTRUCTION</p>
+        <h1>Le mouvement,<br><em>à votre rythme.</em></h1>
+        <p class="lead">Explorez les exercices de physiothérapie et suivez la création de notre bibliothèque libre.</p>
+      </div>
+      <div class="summary" aria-label="Avancement de la collection">
+        <span class="summary-label">LA COLLECTION</span>
+        <div><strong id="total">—</strong><span>fiches prévues</span></div>
+        <div class="summary-row"><span>Images créées</span><strong id="images-count">—</strong></div>
+        <div class="summary-row"><span>Exercices publiés</span><strong id="published-count">—</strong></div>
+      </div>
+    </section>
+    <section class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><p class="eyebrow muted">LA COLLECTION</p><h2 id="library-title">Bibliothèque <span class="count" id="result-count">—</span></h2></div>
+        <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+      </div>
+      <p class="notice">Les fiches en cours sont des modèles, pas des exercices publiés. Leurs classifications sont provisoires. Ces informations ne remplacent pas un avis médical.</p>
+      <div class="filters">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher un exercice ou un muscle…" aria-label="Rechercher un exercice ou un muscle"></label>
+        <fieldset><legend>Parties du corps <small>— plusieurs choix possibles</small></legend><div class="chips" id="body-filters"></div></fieldset>
+        <fieldset><legend>Type d’exercice <small>— plusieurs choix possibles</small></legend><div class="chips" id="type-filters"></div></fieldset>
+        <div class="selects">
+          <label>Matériel <select id="equipment"><option value="">Tous</option></select></label>
+          <label>Image <select id="image-status"><option value="">Toutes</option><option value="yes">Créée</option><option value="no">À créer</option></select></label>
+          <label>Publication <select id="publication-status"><option value="">Toutes les fiches</option><option value="published">Publiées</option><option value="pending">En cours</option></select></label>
+          <label>Trier par <select id="sort"><option value="number">Numéro</option><option value="name">Nom</option></select></label>
+        </div>
+      </div>
+      <div class="results-line" id="results-line" aria-live="polite">Chargement…</div>
+      <div class="cards" id="cards"></div>
+      <p class="empty" id="empty" hidden>Aucun exercice ne correspond à ces filtres.</p>
+      <p class="error" id="error" hidden role="alert"></p>
+    </section>
+  </main>
+  <footer>Physio Exercices · Une bibliothèque libre, construite ensemble. <a href="https://github.com/baptouuuuuu/physio-exercices">Contribuer ↗</a></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-header"><div><p class="eyebrow muted" id="detail-number"></p><h2 id="detail-title"></h2></div><button id="close" class="close" type="button" aria-label="Fermer">×</button></div>
+    <div id="detail-content"></div>
+  </dialog>
+</body>
+</html>

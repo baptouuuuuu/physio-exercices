@@ -11,6 +11,8 @@ Base libre d'exercices de kinésithérapie (images + descriptions), au **même f
 ```
 exercises.json        Base publiée (format RepDB, schema_version 3) — générée
 PROGRESS.md           Suivi d'avancement (images / fiches / publiés) — généré
+catalogue.json        Index des fiches et états pour l'interface web — généré
+index.html, app.js, style.css  Bibliothèque web statique
 templates/            Une fiche par exercice : 001-pendulaire-d-epaule.json …
 images/flat/          Images finales : <id>-main.webp
 reference/            Image de référence donnée au générateur d'images
@@ -45,10 +47,16 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
    node scripts/build.mjs
    ```
 
-   Le script vérifie les fiches, met à jour `PROGRESS.md` et ajoute à `exercises.json` tous les exercices dont l'**image existe** et dont la **fiche est complète**.
-5. **Commit** : fiche, image, `exercises.json` et `PROGRESS.md` ensemble (ex. `Ajoute l'exercice 1 : pendulaire d'épaule`).
+   Le script vérifie les fiches, met à jour `PROGRESS.md` et `catalogue.json`, et ajoute à `exercises.json` tous les exercices dont l'**image existe** et dont la **fiche est complète**.
+5. **Commit** : fiche, image, `exercises.json`, `catalogue.json` et `PROGRESS.md` ensemble (ex. `Ajoute l'exercice 1 : pendulaire d'épaule`).
 
-Ne modifiez jamais `exercises.json` ni `PROGRESS.md` à la main.
+Ne modifiez jamais `exercises.json`, `catalogue.json` ni `PROGRESS.md` à la main.
+
+## Bibliothèque web
+
+L'interface affiche les fiches prévues et leur état, même lorsque la base publiée est vide. Filtrez par nom, partie du corps, type, matériel renseigné ou état de l'image et de publication. Les classements des fiches en cours sont provisoires et doivent être vérifiés avant publication.
+
+Pour l'essayer localement, depuis la racine du dépôt, lancez `python3 -m http.server 8000` et ouvrez `http://localhost:8000/`. Un serveur HTTP est nécessaire pour charger le catalogue.
 
 ## Utilisation depuis fitness-maker
 

@@ -5,6 +5,7 @@
   "type": "module",
   "description": "Base libre d'exercices de kinésithérapie (images et descriptions), au format RepDB.",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
   }
 }
