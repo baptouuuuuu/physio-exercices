@@ -6,8 +6,17 @@
   <meta name="theme-color" content="#f6f7f3">
   <link rel="icon" href="data:,">
   <title>Physio Exercices — Bibliothèque</title>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <script>
+    const version = Date.now();
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = `style.css?v=${version}`;
+    document.head.append(stylesheet);
+    const app = document.createElement('script');
+    app.type = 'module';
+    app.src = `app.js?v=${version}`;
+    document.head.append(app);
+  </script>
 </head>
 <body>
   <header class="topbar">

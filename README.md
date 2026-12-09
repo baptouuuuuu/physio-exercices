@@ -64,6 +64,8 @@ Le site est publié avec GitHub Pages : https://baptouuuuuu.github.io/physio-exe
 
 Pour l'essayer localement, depuis la racine du dépôt, lancez `python3 -m http.server 8000` et ouvrez `http://localhost:8000/`. Un serveur HTTP est nécessaire pour charger le catalogue.
 
+À chaque chargement, l'interface renouvelle les URL du code, des styles et des images et recharge le catalogue sans utiliser le cache du navigateur. Sur GitHub Pages, la page HTML elle-même peut rester temporairement en cache côté navigateur ou CDN : après un déploiement, un rechargement forcé ou quelques minutes d'attente peuvent encore être nécessaires.
+
 ## Utilisation depuis fitness-maker
 
 Les images et le JSON sont servis par GitHub. Avec une révision figée (SHA de 40 caractères) :

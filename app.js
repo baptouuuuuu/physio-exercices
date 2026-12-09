@@ -9,6 +9,12 @@ const $ = id => document.getElementById(id);
 const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const label = (labels, value) => labels[value] || value?.replaceAll('_', ' ') || 'À renseigner';
 const equipment = e => e.equipment || (e.published ? 'none' : 'unknown');
+const version = new URL(import.meta.url).searchParams.get('v') || Date.now();
+const imageUrl = src => {
+  const url = new URL(src, document.baseURI);
+  url.searchParams.set('v', version);
+  return url.href;
+};
 let exercises = [];
 let lastTrigger;
 
@@ -78,7 +84,7 @@ function card(e) {
     track.className = `card-frame-track${frames.length > 1 ? ' is-animated' : ''}`;
     for (const src of frames) {
       const image = document.createElement('img');
-      image.src = src;
+      image.src = imageUrl(src);
       image.alt = '';
       image.loading = 'lazy';
       image.setAttribute('aria-hidden', 'true');
@@ -114,7 +120,7 @@ function openDetail(e, trigger) {
     frames.forEach((src, index) => {
       const figure = document.createElement('figure');
       const image = document.createElement('img');
-      image.src = src;
+      image.src = imageUrl(src);
       image.alt = `Phase ${index + 1} : ${e.name_fr}`;
       image.className = 'detail-image';
       image.loading = 'lazy';
@@ -143,7 +149,7 @@ function openDetail(e, trigger) {
 
 async function init() {
   try {
-    const response = await fetch('catalogue.json');
+    const response = await fetch('catalogue.json', { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('format de catalogue invalide');
