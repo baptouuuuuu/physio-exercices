@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 3,
+  "count": 4,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -92,6 +92,37 @@
             "images/flat/marche-des-doigts-au-mur-flexion-01.webp",
             "images/flat/marche-des-doigts-au-mur-flexion-02.webp",
             "images/flat/marche-des-doigts-au-mur-flexion-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "marche-des-doigts-au-mur-en-diagonale",
+      "name_fr": "Marche des doigts au mur en diagonale",
+      "name_en": "Diagonal Wall Finger Walk",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid",
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Placez-vous légèrement de côté et faites progresser les doigts en diagonale vers le haut, sans tourner le tronc, puis revenez doucement.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Stand slightly side-on and walk your fingers diagonally upward without rotating your trunk, then return slowly.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/marche-des-doigts-au-mur-en-diagonale-01.webp",
+          "frames": [
+            "images/flat/marche-des-doigts-au-mur-en-diagonale-01.webp",
+            "images/flat/marche-des-doigts-au-mur-en-diagonale-02.webp",
+            "images/flat/marche-des-doigts-au-mur-en-diagonale-03.webp"
           ]
         }
       }
