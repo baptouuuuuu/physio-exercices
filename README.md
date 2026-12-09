@@ -4,7 +4,7 @@ Base libre d'exercices de kinésithérapie (images + descriptions), au **même f
 
 > ⚠️ Contenu informatif, non médical. Il ne remplace pas l'avis d'un professionnel de santé.
 
-**État actuel :** les 97 exercices ont une fiche descriptive bilingue dans [`templates/`](templates). `exercises.json` contient les exercices dont la fiche est complète et l'image disponible; pour l'instant, un exercice est publié et les 96 autres attendent leur image. Suivez l'avancement dans **[PROGRESS.md](PROGRESS.md)**.
+**État actuel :** la base `exercises.json` est vide. Les 97 exercices prévus sont déjà préparés sous forme de fiches à compléter dans [`templates/`](templates). Suivez l'avancement dans **[PROGRESS.md](PROGRESS.md)**.
 
 ## Structure
 
@@ -21,11 +21,11 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
 
 ## Remplir la base (guide contributeur)
 
-1. **Choisir un exercice** sans image dans [PROGRESS.md](PROGRESS.md) (colonne Image à ⬜).
+1. **Choisir un exercice** non terminé dans [PROGRESS.md](PROGRESS.md) (colonne Image ou Fiche à ⬜).
 2. **Créer l'image**
    - Placez l'image de référence dans `reference/reference.png`.
    - Fournissez-la à votre outil de génération avec le champ `prompt` de la fiche (il commence déjà par « Conserve l'identité visuelle et le personnage de l'image fournie. »). Comprenez l'image attendue pour chaque exercice et adaptez le prompt si besoin ; envoyez toujours l'image de référence **et** le prompt ensemble, dans le même message.
-   - Si l'exercice est un mouvement, générez 2 ou 3 images montrant les phases du mouvement (position de départ, phase intermédiaire, fin), puis assemblez-les côte à côte en une seule image composite affichée simultanément.
+   - Si l'exercice est un mouvement, générez 2 ou 3 images distinctes montrant les phases du mouvement (position de départ, phase intermédiaire, fin). Jamais de triptyque : chaque phase est une image séparée. L'image principale est `images/flat/<id>-main.webp`, les autres phases sont `images/flat/<id>-phase2.webp` et `images/flat/<id>-phase3.webp`.
    - Vérifiez visuellement chaque image générée : si elle ne correspond pas à l'exercice attendu, régénérez-la.
    - Enregistrez le résultat en **WebP** sous `images/flat/<id>-main.webp` (`<id>` = champ `id` de la fiche ; chemin exact dans `images.flat.main`). Même cadrage et même fond pour toutes les images.
 3. **Rédiger la fiche** `templates/NNN-<id>.json` :
@@ -34,14 +34,14 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
    |---|---|
    | `id` | Identifiant stable, en minuscules, chiffres et tirets. Ne pas le changer. |
    | `number` | Numéro de l'exercice (identique au préfixe du fichier). |
-   | `name_fr` / `name_en` | Nom en français et en anglais (préremplis, à vérifier). |
+   | `name_fr` / `name_en` | Nom en français (prérempli) et en anglais (**à renseigner**). |
    | `category` | `strength` ou `stretching` (prérempli, à ajuster si besoin). |
    | `body_part` | `back`, `chest`, `core`, `full_body`, `lower_arms`, `lower_legs`, `shoulders`, `upper_arms` ou `upper_legs` (prérempli). |
    | `equipment` | Matériel principal (ex. `band`, `dumbbell`) ; laisser `""` si aucun. |
-   | `primary_muscles` | Muscles principaux en anglais `snake_case` (ex. `["rotator_cuff"]`), préremplis et à vérifier. |
-   | `instructions_en` / `instructions_fr` | Étapes de l'exercice, une phrase par élément, préremplies en anglais et en français; à vérifier et adapter si besoin. |
+   | `primary_muscles` | Muscles principaux en anglais `snake_case` (ex. `["rotator_cuff"]`). **Obligatoire.** |
+   | `instructions_en` / `instructions_fr` | Étapes de l'exercice, une phrase par élément. `instructions_en` est **obligatoire**. |
    | `images.flat.main` | Chemin de l'image, ne pas modifier. |
-   | `prompt` | Prompt détaillé de génération d'image (retiré lors de la publication); vérifier qu'il représente fidèlement le mouvement. |
+   | `prompt` | Prompt de génération d'image (retiré lors de la publication). |
 
 4. **Régénérer** le suivi et la base :
 
