@@ -56,6 +56,8 @@ Ne modifiez jamais `exercises.json`, `catalogue.json` ni `PROGRESS.md` à la mai
 
 L'interface affiche les fiches prévues et leur état, même lorsque la base publiée est vide. Filtrez par nom, partie du corps, type, matériel renseigné ou état de l'image et de publication. Les classements des fiches en cours sont provisoires et doivent être vérifiés avant publication.
 
+Le site est publié avec GitHub Pages : https://baptouuuuuu.github.io/physio-exercices/.
+
 Pour l'essayer localement, depuis la racine du dépôt, lancez `python3 -m http.server 8000` et ouvrez `http://localhost:8000/`. Un serveur HTTP est nécessaire pour charger le catalogue.
 
 ## Utilisation depuis fitness-maker
