@@ -22,8 +22,13 @@
   ],
   "images": {
     "flat": {
-      "main": "images/flat/etirement-fessier-en-figure-quatre-main.webp"
+      "main": "images/flat/etirement-fessier-en-figure-quatre-01.webp",
+      "frames": [
+        "images/flat/etirement-fessier-en-figure-quatre-01.webp",
+        "images/flat/etirement-fessier-en-figure-quatre-02.webp",
+        "images/flat/etirement-fessier-en-figure-quatre-03.webp"
+      ]
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, cheville croisée sur la cuisse opposée en forme de quatre. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : entrée progressive dans l’étirement, sans rebond; panneau droit : sortie contrôlée de l’étirement. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, cheville croisée sur la cuisse opposée en forme de quatre. Crée trois illustrations pédagogiques distinctes, chacune enregistrée dans son propre fichier, sans collage, panneau ni triptyque. Image 1 : position de départ; Image 2 : entrée progressive dans l’étirement, sans rebond; Image 3 : sortie contrôlée de l’étirement. L’image de la phase 2 doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois images le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

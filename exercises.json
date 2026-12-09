@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 1,
+  "count": 2,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -25,7 +25,43 @@
       ],
       "images": {
         "flat": {
-          "main": "images/flat/pendulaire-d-epaule-main.webp"
+          "main": "images/flat/pendulaire-d-epaule-01.webp",
+          "frames": [
+            "images/flat/pendulaire-d-epaule-01.webp",
+            "images/flat/pendulaire-d-epaule-02.webp",
+            "images/flat/pendulaire-d-epaule-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glisse-de-bras-sur-table",
+      "name_fr": "Glissé de bras sur table",
+      "name_en": "Tabletop Arm Slides",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid",
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Asseyez-vous face à la table, posez l’avant-bras sur une serviette et faites glisser la main vers l’avant sans hausser l’épaule, puis ramenez-la.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit facing a table with your forearm on a towel; slide your hand forward without shrugging, then bring it back.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/glisse-de-bras-sur-table-01.webp",
+          "frames": [
+            "images/flat/glisse-de-bras-sur-table-01.webp",
+            "images/flat/glisse-de-bras-sur-table-02.webp",
+            "images/flat/glisse-de-bras-sur-table-03.webp"
+          ]
         }
       }
     }

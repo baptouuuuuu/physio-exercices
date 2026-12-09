@@ -14,9 +14,13 @@ for (const file of files) {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(t.id) || file !== expected) throw new Error(`${file} : nom de fichier ou id invalide (attendu ${expected}).`);
   if (ids.has(t.id)) throw new Error(`${file} : id en double.`);
   ids.add(t.id);
-  const main = t.images?.flat?.main;
-  if (main !== `images/flat/${t.id}-main.webp`) throw new Error(`${file} : images.flat.main doit valoir images/flat/${t.id}-main.webp.`);
-  const image = await exists(main);
+  const frames = t.images?.flat?.frames;
+  const expectedFrames = [1, 2, 3].map(n => `images/flat/${t.id}-0${n}.webp`);
+  if (!Array.isArray(frames) || JSON.stringify(frames) !== JSON.stringify(expectedFrames)) {
+    throw new Error(`${file} : images.flat.frames doit contenir les trois fichiers ${expectedFrames.join(', ')}.`);
+  }
+  if (t.images.flat.main !== frames[0]) throw new Error(`${file} : images.flat.main doit référencer la première image.`);
+  const image = (await Promise.all(frames.map(exists))).every(Boolean);
   const text = Boolean(t.name_en?.trim() && t.primary_muscles?.length && t.instructions_en?.length && t.instructions_en.every(s => s.trim()));
   rows.push({ t, image, text });
 }

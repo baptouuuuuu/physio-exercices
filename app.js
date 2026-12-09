@@ -37,6 +37,11 @@ function textElement(tag, text, className) {
   return element;
 }
 
+function imageFrames(exercise) {
+  const frames = exercise.images?.flat?.frames;
+  return frames?.length ? frames : [exercise.images?.flat?.main].filter(Boolean);
+}
+
 function render() {
   const query = normalize($('search').value.trim());
   const bodies = selected('body');
@@ -65,12 +70,22 @@ function card(e) {
   button.addEventListener('click', () => openDetail(e, button));
   const visual = document.createElement('div');
   visual.className = 'card-visual';
-  if (e.image_created) {
-    const image = document.createElement('img');
-    image.src = e.images.flat.main;
-    image.alt = '';
-    image.loading = 'lazy';
-    visual.append(image);
+  const frames = imageFrames(e);
+  if (e.image_created && frames.length) {
+    const animation = document.createElement('div');
+    animation.className = 'card-animation';
+    const track = document.createElement('div');
+    track.className = `card-frame-track${frames.length > 1 ? ' is-animated' : ''}`;
+    for (const src of frames) {
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = '';
+      image.loading = 'lazy';
+      image.setAttribute('aria-hidden', 'true');
+      track.append(image);
+    }
+    animation.append(track);
+    visual.append(animation);
   } else {
     visual.append(textElement('span', '✳', 'placeholder-icon'), textElement('span', 'Image à créer', 'placeholder-label'));
   }
@@ -92,12 +107,21 @@ function openDetail(e, trigger) {
   $('detail-title').textContent = e.name_fr;
   const content = $('detail-content');
   content.replaceChildren();
-  if (e.image_created) {
-    const img = document.createElement('img');
-    img.src = e.images.flat.main;
-    img.alt = `Illustration : ${e.name_fr}`;
-    img.className = 'detail-image';
-    content.append(img);
+  const frames = imageFrames(e);
+  if (e.image_created && frames.length) {
+    const gallery = document.createElement('div');
+    gallery.className = 'detail-gallery';
+    frames.forEach((src, index) => {
+      const figure = document.createElement('figure');
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = `Phase ${index + 1} : ${e.name_fr}`;
+      image.className = 'detail-image';
+      image.loading = 'lazy';
+      figure.append(image, textElement('figcaption', `Phase ${index + 1}`));
+      gallery.append(figure);
+    });
+    content.append(gallery);
   }
   content.append(textElement('p', `${label(bodyLabels, e.body_part)} · ${label(typeLabels, e.category)} · ${label(equipmentLabels, equipment(e))}`, 'detail-meta'));
   const instructions = e.instructions_fr?.length ? e.instructions_fr : e.instructions_en;
@@ -108,7 +132,7 @@ function openDetail(e, trigger) {
     content.append(list);
   } else content.append(textElement('p', 'Instructions à rédiger.', 'muted-text'));
   content.append(textElement('h3', 'Image'));
-  content.append(textElement('p', e.image_created ? 'Image créée.' : 'Image à créer.', 'muted-text'));
+  content.append(textElement('p', e.image_created ? 'Images créées.' : 'Images à créer.', 'muted-text'));
   if (e.prompt) {
     content.append(textElement('h3', 'Prompt de création'));
     content.append(textElement('p', e.prompt, 'prompt'));

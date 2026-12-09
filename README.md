@@ -4,7 +4,7 @@ Base libre d'exercices de kinésithérapie (images + descriptions), au **même f
 
 > ⚠️ Contenu informatif, non médical. Il ne remplace pas l'avis d'un professionnel de santé.
 
-**État actuel :** la base `exercises.json` est vide. Les 97 exercices prévus sont déjà préparés sous forme de fiches à compléter dans [`templates/`](templates). Suivez l'avancement dans **[PROGRESS.md](PROGRESS.md)**.
+**État actuel :** les 97 exercices ont une fiche descriptive bilingue dans [`templates/`](templates). Deux exercices ont leurs trois images et sont publiés dans `exercises.json`; les 95 autres attendent leurs images. Suivez l'avancement dans **[PROGRESS.md](PROGRESS.md)**.
 
 ## Structure
 
@@ -14,7 +14,7 @@ PROGRESS.md           Suivi d'avancement (images / fiches / publiés) — géné
 catalogue.json        Index des fiches et états pour l'interface web — généré
 index.html, app.js, style.css  Bibliothèque web statique
 templates/            Une fiche par exercice : 001-pendulaire-d-epaule.json …
-images/flat/          Images finales : <id>-main.webp
+images/flat/          Trois images de phase : <id>-01.webp, <id>-02.webp, <id>-03.webp
 reference/            Image de référence donnée au générateur d'images
 scripts/build.mjs     Génère exercises.json et PROGRESS.md
 ```
@@ -25,9 +25,10 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
 2. **Créer l'image**
    - Placez l'image de référence dans `reference/reference.png`.
    - Fournissez-la à votre outil de génération avec le champ `prompt` de la fiche (il commence déjà par « Conserve l'identité visuelle et le personnage de l'image fournie. »). Comprenez l'image attendue pour chaque exercice et adaptez le prompt si besoin ; envoyez toujours l'image de référence **et** le prompt ensemble, dans le même message.
-   - Si l'exercice est un mouvement, générez 2 ou 3 images distinctes montrant les phases du mouvement (position de départ, phase intermédiaire, fin). Jamais de triptyque : chaque phase est une image séparée. L'image principale est `images/flat/<id>-main.webp`, les autres phases sont `images/flat/<id>-phase2.webp` et `images/flat/<id>-phase3.webp`.
+   - Générez **trois images distinctes**, chacune dans son propre fichier : image 1 pour la position de départ, image 2 pour le mouvement ou le maintien, image 3 pour le retour ou le relâchement. Pour un exercice sans mouvement, montrez l'installation, la position à tenir, puis le relâchement.
+   - Ne créez jamais de triptyque, de collage ou d'image composite : chaque fichier doit contenir une seule image de phase. Gardez le même personnage, le même angle de vue et le même fond pour les trois phases.
    - Vérifiez visuellement chaque image générée : si elle ne correspond pas à l'exercice attendu, régénérez-la.
-   - Enregistrez le résultat en **WebP** sous `images/flat/<id>-main.webp` (`<id>` = champ `id` de la fiche ; chemin exact dans `images.flat.main`). Même cadrage et même fond pour toutes les images.
+   - Enregistrez les trois résultats en **WebP** sous `images/flat/<id>-01.webp`, `images/flat/<id>-02.webp` et `images/flat/<id>-03.webp` (`<id>` = champ `id` de la fiche). Les trois chemins doivent figurer dans `images.flat.frames`, dans cet ordre. `images.flat.main` référence la première image.
 3. **Rédiger la fiche** `templates/NNN-<id>.json` :
 
    | Champ | Description |
@@ -38,10 +39,11 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
    | `category` | `strength` ou `stretching` (prérempli, à ajuster si besoin). |
    | `body_part` | `back`, `chest`, `core`, `full_body`, `lower_arms`, `lower_legs`, `shoulders`, `upper_arms` ou `upper_legs` (prérempli). |
    | `equipment` | Matériel principal (ex. `band`, `dumbbell`) ; laisser `""` si aucun. |
-   | `primary_muscles` | Muscles principaux en anglais `snake_case` (ex. `["rotator_cuff"]`). **Obligatoire.** |
-   | `instructions_en` / `instructions_fr` | Étapes de l'exercice, une phrase par élément. `instructions_en` est **obligatoire**. |
-   | `images.flat.main` | Chemin de l'image, ne pas modifier. |
-   | `prompt` | Prompt de génération d'image (retiré lors de la publication). |
+   | `primary_muscles` | Muscles principaux en anglais `snake_case` (ex. `["rotator_cuff"]`), préremplis et à vérifier. |
+   | `instructions_en` / `instructions_fr` | Étapes de l'exercice, une phrase par élément, préremplies en anglais et en français; à vérifier et adapter si besoin. |
+   | `images.flat.frames` | Les trois chemins d'images WebP, dans l'ordre des phases. |
+   | `images.flat.main` | Chemin de la première image (`frames[0]`), conservé pour compatibilité. |
+   | `prompt` | Prompt détaillé de génération d'image (retiré lors de la publication); vérifier qu'il représente fidèlement le mouvement. |
 
 4. **Régénérer** le suivi et la base :
 
@@ -49,14 +51,14 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
    node scripts/build.mjs
    ```
 
-   Le script vérifie les fiches, met à jour `PROGRESS.md` et `catalogue.json`, et ajoute à `exercises.json` tous les exercices dont l'**image existe** et dont la **fiche est complète**.
-5. **Commit** : fiche, image, `exercises.json`, `catalogue.json` et `PROGRESS.md` ensemble (ex. `Ajoute l'exercice 1 : pendulaire d'épaule`).
+   Le script vérifie les fiches, vérifie que les **trois images** existent, met à jour `PROGRESS.md` et `catalogue.json`, et ajoute à `exercises.json` les exercices dont les trois images sont disponibles et dont la fiche est complète.
+5. **Commit** : fiche, trois images, `exercises.json`, `catalogue.json` et `PROGRESS.md` ensemble (ex. `Ajoute l'exercice 1 : pendulaire d'épaule`).
 
 Ne modifiez jamais `exercises.json`, `catalogue.json` ni `PROGRESS.md` à la main.
 
 ## Bibliothèque web
 
-L'interface affiche les fiches prévues et leur état, même lorsque la base publiée est vide. Filtrez par nom, partie du corps, type, matériel renseigné ou état de l'image et de publication. Les classements des fiches en cours sont provisoires et doivent être vérifiés avant publication.
+L'interface affiche les fiches prévues et leur état, même lorsque la base publiée est vide. Les trois images d'un exercice défilent en boucle sur les cartes; un clic ouvre la fiche et affiche les trois images séparément. Filtrez par nom, partie du corps, type, matériel renseigné ou état de l'image et de publication. Les classements des fiches en cours sont provisoires et doivent être vérifiés avant publication.
 
 Le site est publié avec GitHub Pages : https://baptouuuuuu.github.io/physio-exercices/.
 
@@ -68,7 +70,7 @@ Les images et le JSON sont servis par GitHub. Avec une révision figée (SHA de 
 
 ```
 https://raw.githubusercontent.com/baptouuuuuu/physio-exercices/<REVISION_40_CARACTERES>/exercises.json
-https://raw.githubusercontent.com/baptouuuuuu/physio-exercices/<REVISION_40_CARACTERES>/images/flat/<id>-main.webp
+https://raw.githubusercontent.com/baptouuuuuu/physio-exercices/<REVISION_40_CARACTERES>/images/flat/<id>-01.webp
 ```
 
 Pour l'intégrer comme catalogue supplémentaire, suivez la section « autre dépôt au même format » du README de fitness-maker (`node generate-data.mjs exercises.json physio-data.js`, puis enregistrement dans `additional-catalogs.js` avec un préfixe unique, par ex. `physio`, et un audit d'équipement pour chaque exercice).
