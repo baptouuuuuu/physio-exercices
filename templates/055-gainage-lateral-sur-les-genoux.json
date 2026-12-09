@@ -1,0 +1,18 @@
+{
+  "id": "gainage-lateral-sur-les-genoux",
+  "number": 55,
+  "name_fr": "Gainage latéral sur les genoux",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/gainage-lateral-sur-les-genoux-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en appui sur un avant-bras et les genoux, bassin soulevé et corps aligné."
+}

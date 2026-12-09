@@ -1,0 +1,18 @@
+{
+  "id": "coquillage-couche-sur-le-cote",
+  "number": 80,
+  "name_fr": "Coquillage couché sur le côté",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/coquillage-couche-sur-le-cote-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, pieds joints, genou supérieur ouvert et bassin stable."
+}

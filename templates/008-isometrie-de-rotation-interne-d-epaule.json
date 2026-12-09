@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-rotation-interne-d-epaule",
+  "number": 8,
+  "name_fr": "Isométrie de rotation interne d’épaule",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-rotation-interne-d-epaule-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, coude plié contre le flanc et paume pressée contre le mur."
+}

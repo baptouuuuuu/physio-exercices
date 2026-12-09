@@ -1,0 +1,18 @@
+{
+  "id": "bascule-du-bassin-allonge",
+  "number": 49,
+  "name_fr": "Bascule du bassin allongé",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/bascule-du-bassin-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin basculé pour aplatir doucement les lombaires."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "extension-lombaire-debout",
+  "number": 58,
+  "name_fr": "Extension lombaire debout",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/extension-lombaire-debout-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, mains sur le bassin, tronc doucement incliné vers l’arrière et genoux détendus."
+}

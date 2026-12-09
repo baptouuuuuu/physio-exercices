@@ -1,0 +1,18 @@
+{
+  "id": "tirage-horizontal-assis-avec-elastique",
+  "number": 16,
+  "name_fr": "Tirage horizontal assis avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/tirage-horizontal-assis-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambes allongées, élastique tenu à deux mains, coudes tirés en arrière près du tronc."
+}

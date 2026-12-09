@@ -1,0 +1,18 @@
+{
+  "id": "flexion-dorsale-de-cheville-avec-elastique",
+  "number": 86,
+  "name_fr": "Flexion dorsale de cheville avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-dorsale-de-cheville-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambe tendue, pied ramené vers le tibia contre un élastique fixé devant."
+}

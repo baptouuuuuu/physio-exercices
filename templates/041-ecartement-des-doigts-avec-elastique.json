@@ -1,0 +1,18 @@
+{
+  "id": "ecartement-des-doigts-avec-elastique",
+  "number": 41,
+  "name_fr": "Écartement des doigts avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/ecartement-des-doigts-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main, doigts écartés contre un petit élastique en boucle."
+}

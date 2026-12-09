@@ -1,0 +1,18 @@
+{
+  "id": "marche-en-tandem-avec-appui",
+  "number": 97,
+  "name_fr": "Marche en tandem avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/marche-en-tandem-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage avançant en ligne, talon d’un pied juste devant les orteils de l’autre, main près d’un appui."
+}

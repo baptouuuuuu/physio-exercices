@@ -1,0 +1,18 @@
+{
+  "id": "gainage-abdominal-doux-allonge",
+  "number": 48,
+  "name_fr": "Gainage abdominal doux, allongé",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/gainage-abdominal-doux-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, mains sur le bas-ventre et bassin immobile."
+}

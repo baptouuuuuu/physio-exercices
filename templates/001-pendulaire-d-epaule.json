@@ -1,0 +1,18 @@
+{
+  "id": "pendulaire-d-epaule",
+  "number": 1,
+  "name_fr": "Pendulaire d’épaule",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pendulaire-d-epaule-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, buste penché, une main appuyée sur une table et l’autre bras relâché pendant librement."
+}

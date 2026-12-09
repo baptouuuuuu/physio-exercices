@@ -1,0 +1,18 @@
+{
+  "id": "montee-sur-marche-avec-appui",
+  "number": 62,
+  "name_fr": "Montée sur marche avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/montee-sur-marche-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage montant sur une marche basse, pied entier sur la marche et main proche d’un support."
+}

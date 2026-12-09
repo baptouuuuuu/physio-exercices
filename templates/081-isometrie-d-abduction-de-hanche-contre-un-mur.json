@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-abduction-de-hanche-contre-un-mur",
+  "number": 81,
+  "name_fr": "Isométrie d’abduction de hanche contre un mur",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-abduction-de-hanche-contre-un-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, genou fléchi et face externe du genou appuyée contre le mur."
+}

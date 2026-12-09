@@ -1,0 +1,18 @@
+{
+  "id": "pont-fessier-avec-gainage",
+  "number": 54,
+  "name_fr": "Pont fessier avec gainage",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pont-fessier-avec-gainage-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin soulevé et tronc aligné avec les cuisses."
+}

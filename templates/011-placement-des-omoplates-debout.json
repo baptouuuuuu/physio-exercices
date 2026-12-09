@@ -1,0 +1,18 @@
+{
+  "id": "placement-des-omoplates-debout",
+  "number": 11,
+  "name_fr": "Placement des omoplates debout",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/placement-des-omoplates-debout-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, épaules basses et omoplates légèrement rapprochées."
+}

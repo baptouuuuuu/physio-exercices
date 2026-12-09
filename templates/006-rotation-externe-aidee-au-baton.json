@@ -1,0 +1,18 @@
+{
+  "id": "rotation-externe-aidee-au-baton",
+  "number": 6,
+  "name_fr": "Rotation externe aidée au bâton",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-externe-aidee-au-baton-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé, coude fléchi contre le flanc, avant-bras guidé vers l’extérieur par un bâton tenu à deux mains."
+}

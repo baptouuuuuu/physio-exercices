@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-extension-du-genou-assis",
+  "number": 68,
+  "name_fr": "Isométrie d’extension du genou assis",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-extension-du-genou-assis-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, genou fléchi, tibia poussant doucement contre l’autre pied sans déplacement."
+}

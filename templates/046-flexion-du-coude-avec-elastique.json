@@ -1,0 +1,18 @@
+{
+  "id": "flexion-du-coude-avec-elastique",
+  "number": 46,
+  "name_fr": "Flexion du coude avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-du-coude-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, pied bloquant un élastique, avant-bras remonté vers l’épaule et coude contre le flanc."
+}

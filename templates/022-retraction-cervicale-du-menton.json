@@ -1,0 +1,18 @@
+{
+  "id": "retraction-cervicale-du-menton",
+  "number": 22,
+  "name_fr": "Rétraction cervicale du menton",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/retraction-cervicale-du-menton-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil, tête droite et menton légèrement rentré vers l’arrière sans fléchir le cou."
+}

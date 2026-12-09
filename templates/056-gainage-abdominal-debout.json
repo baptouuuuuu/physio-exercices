@@ -1,0 +1,18 @@
+{
+  "id": "gainage-abdominal-debout",
+  "number": 56,
+  "name_fr": "Gainage abdominal debout",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/gainage-abdominal-debout-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, mains sur le bas-ventre et côtes alignées sur le bassin."
+}

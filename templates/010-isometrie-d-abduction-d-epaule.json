@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-abduction-d-epaule",
+  "number": 10,
+  "name_fr": "Isométrie d’abduction d’épaule",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-abduction-d-epaule-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil, bras le long du corps et face externe du bras poussant doucement contre un mur."
+}

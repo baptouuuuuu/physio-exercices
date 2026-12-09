@@ -1,0 +1,18 @@
+{
+  "id": "equilibre-unipodal-avec-appui",
+  "number": 71,
+  "name_fr": "Équilibre unipodal avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/equilibre-unipodal-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, en équilibre sur un pied, autre pied légèrement décollé."
+}

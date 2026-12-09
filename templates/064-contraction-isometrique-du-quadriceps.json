@@ -1,0 +1,18 @@
+{
+  "id": "contraction-isometrique-du-quadriceps",
+  "number": 64,
+  "name_fr": "Contraction isométrique du quadriceps",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/contraction-isometrique-du-quadriceps-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé, jambe tendue, serviette roulée sous le genou et quadriceps contracté."
+}

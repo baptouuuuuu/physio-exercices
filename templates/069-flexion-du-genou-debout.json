@@ -1,0 +1,18 @@
+{
+  "id": "flexion-du-genou-debout",
+  "number": 69,
+  "name_fr": "Flexion du genou debout",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-du-genou-debout-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, un genou fléchi et talon rapproché de la fesse."
+}

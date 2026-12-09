@@ -1,0 +1,18 @@
+{
+  "id": "maintien-au-mur-en-flexion-legere",
+  "number": 70,
+  "name_fr": "Maintien au mur en flexion légère",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/maintien-au-mur-en-flexion-legere-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage dos au mur en position assise haute, genoux modérément fléchis et pieds au sol."
+}

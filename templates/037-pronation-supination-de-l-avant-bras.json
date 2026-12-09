@@ -1,0 +1,18 @@
+{
+  "id": "pronation-supination-de-l-avant-bras",
+  "number": 37,
+  "name_fr": "Pronation-supination de l’avant-bras",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pronation-supination-de-l-avant-bras-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, coude fléchi près du corps, avant-bras tourné paume vers le haut."
+}

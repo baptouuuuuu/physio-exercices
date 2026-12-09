@@ -1,0 +1,18 @@
+{
+  "id": "flexion-excentrique-du-poignet-avec-haltere",
+  "number": 35,
+  "name_fr": "Flexion excentrique du poignet avec haltère",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-excentrique-du-poignet-avec-haltere-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table paume vers le haut, poignet abaissant un haltère léger au bord de la table."
+}

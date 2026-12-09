@@ -1,0 +1,18 @@
+{
+  "id": "poussee-du-dentele-anterieur-allonge",
+  "number": 12,
+  "name_fr": "Poussée du dentelé antérieur, allongé",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/poussee-du-dentele-anterieur-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le dos, bras tendu vers le plafond et omoplate légèrement décollée."
+}

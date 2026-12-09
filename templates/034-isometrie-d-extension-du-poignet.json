@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-extension-du-poignet",
+  "number": 34,
+  "name_fr": "Isométrie d’extension du poignet",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-extension-du-poignet-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras posé paume vers le bas, autre main sur le dos de la main travaillée."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "maintien-postural-contre-un-mur",
+  "number": 32,
+  "name_fr": "Maintien postural contre un mur",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/maintien-postural-contre-un-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos au mur, pieds légèrement avancés, tête et haut du dos alignés."
+}

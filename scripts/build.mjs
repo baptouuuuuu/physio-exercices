@@ -1,0 +1,50 @@
+// Construit exercises.json (format RepDB) et PROGRESS.md à partir de templates/*.json.
+// Usage : node scripts/build.mjs
+import { readdir, readFile, writeFile, access } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const root = new URL('../', import.meta.url);
+const exists = path => access(new URL(path, root)).then(() => true, () => false);
+const files = (await readdir(new URL('templates/', root))).filter(f => /^\d{3}-.+\.json$/.test(f)).sort();
+
+const rows = [];
+const ids = new Set();
+for (const file of files) {
+  const t = JSON.parse(await readFile(new URL(`templates/${file}`, root), 'utf8'));
+  const expected = `${String(t.number).padStart(3, '0')}-${t.id}.json`;
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(t.id) || file !== expected) throw new Error(`${file} : nom de fichier ou id invalide (attendu ${expected}).`);
+  if (ids.has(t.id)) throw new Error(`${file} : id en double.`);
+  ids.add(t.id);
+  const main = t.images?.flat?.main;
+  if (main !== `images/flat/${t.id}-main.webp`) throw new Error(`${file} : images.flat.main doit valoir images/flat/${t.id}-main.webp.`);
+  const image = await exists(main);
+  const text = Boolean(t.name_en?.trim() && t.primary_muscles?.length && t.instructions_en?.length && t.instructions_en.every(s => s.trim()));
+  rows.push({ t, image, text });
+}
+
+const published = rows.filter(r => r.image && r.text).map(({ t }) => {
+  const { number, prompt, equipment, ...entry } = t;
+  return { ...entry, ...(equipment ? { equipment } : {}) };
+});
+await writeFile(new URL('exercises.json', root), JSON.stringify({
+  name: 'Physio Exercices', schema_version: 3, count: published.length, exercises: published
+}, null, 2) + '\n');
+
+const total = rows.length;
+const count = key => rows.filter(r => r[key]).length;
+const complete = published.length;
+const percent = n => Math.round((n / total) * 100);
+const bar = n => '█'.repeat(Math.round((n / total) * 20)).padEnd(20, '░');
+const mark = ok => ok ? '✅' : '⬜';
+const lines = [
+  '# Avancement', '',
+  '> Fichier généré par `node scripts/build.mjs`. Ne pas le modifier à la main.', '',
+  '| Étape | Avancement | |', '|---|---|---|',
+  `| Images créées | ${count('image')}/${total} (${percent(count('image'))} %) | \`${bar(count('image'))}\` |`,
+  `| Fiches rédigées | ${count('text')}/${total} (${percent(count('text'))} %) | \`${bar(count('text'))}\` |`,
+  `| Publiés dans \`exercises.json\` | ${complete}/${total} (${percent(complete)} %) | \`${bar(complete)}\` |`, '',
+  '| N° | Exercice | Image | Fiche | Publié |', '|---:|---|:---:|:---:|:---:|',
+  ...rows.map(({ t, image, text }) => `| ${t.number} | [${t.name_fr}](templates/${String(t.number).padStart(3, '0')}-${t.id}.json) | ${mark(image)} | ${mark(text)} | ${mark(image && text)} |`)
+];
+await writeFile(new URL('PROGRESS.md', root), lines.join('\n') + '\n');
+console.log(`Images ${count('image')}/${total} · fiches ${count('text')}/${total} · publiés ${complete}/${total}`);

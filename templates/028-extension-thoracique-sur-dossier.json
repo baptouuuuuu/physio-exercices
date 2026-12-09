@@ -1,0 +1,18 @@
+{
+  "id": "extension-thoracique-sur-dossier",
+  "number": 28,
+  "name_fr": "Extension thoracique sur dossier",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/extension-thoracique-sur-dossier-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis sur une chaise, haut du dos en extension sur le dossier, mains soutenant la tête."
+}

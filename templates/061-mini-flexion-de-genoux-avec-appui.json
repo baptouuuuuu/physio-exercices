@@ -1,0 +1,18 @@
+{
+  "id": "mini-flexion-de-genoux-avec-appui",
+  "number": 61,
+  "name_fr": "Mini-flexion de genoux avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/mini-flexion-de-genoux-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout tenant un support, genoux légèrement fléchis et alignés avec les pieds."
+}

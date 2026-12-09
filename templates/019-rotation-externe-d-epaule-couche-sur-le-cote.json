@@ -1,0 +1,18 @@
+{
+  "id": "rotation-externe-d-epaule-couche-sur-le-cote",
+  "number": 19,
+  "name_fr": "Rotation externe d’épaule couché sur le côté",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, coude plié contre le flanc et avant-bras supérieur levé vers le plafond."
+}

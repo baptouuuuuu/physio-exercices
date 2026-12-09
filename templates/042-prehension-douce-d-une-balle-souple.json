@@ -1,0 +1,18 @@
+{
+  "id": "prehension-douce-d-une-balle-souple",
+  "number": 42,
+  "name_fr": "Préhension douce d’une balle souple",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/prehension-douce-d-une-balle-souple-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main comprimant doucement une petite balle souple."
+}

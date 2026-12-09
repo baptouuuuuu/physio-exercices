@@ -1,0 +1,18 @@
+{
+  "id": "etirement-fessier-en-figure-quatre",
+  "number": 77,
+  "name_fr": "Étirement fessier en figure quatre",
+  "name_en": "",
+  "category": "stretching",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/etirement-fessier-en-figure-quatre-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, cheville croisée sur la cuisse opposée en forme de quatre."
+}

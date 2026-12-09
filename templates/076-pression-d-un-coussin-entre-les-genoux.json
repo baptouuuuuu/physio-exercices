@@ -1,0 +1,18 @@
+{
+  "id": "pression-d-un-coussin-entre-les-genoux",
+  "number": 76,
+  "name_fr": "Pression d’un coussin entre les genoux",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pression-d-un-coussin-entre-les-genoux-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis et coussin souple maintenu entre les genoux."
+}

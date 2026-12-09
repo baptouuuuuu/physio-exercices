@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-extension-cervicale",
+  "number": 26,
+  "name_fr": "Isométrie d’extension cervicale",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-extension-cervicale-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de profil, mains derrière la tête, poussée légère vers l’arrière sans mouvement."
+}

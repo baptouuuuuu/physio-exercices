@@ -1,0 +1,18 @@
+{
+  "id": "pompes-de-cheville",
+  "number": 85,
+  "name_fr": "Pompes de cheville",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pompes-de-cheville-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, jambe soutenue, pied ramené vers le tibia dans un mouvement de flexion de cheville."
+}

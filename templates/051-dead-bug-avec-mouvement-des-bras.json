@@ -1,0 +1,18 @@
+{
+  "id": "dead-bug-avec-mouvement-des-bras",
+  "number": 51,
+  "name_fr": "Dead bug avec mouvement des bras",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/dead-bug-avec-mouvement-des-bras-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, un bras tendu au-dessus de la tête et tronc stable."
+}

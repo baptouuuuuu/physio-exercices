@@ -1,0 +1,18 @@
+{
+  "id": "extension-d-un-bras-a-quatre-pattes",
+  "number": 52,
+  "name_fr": "Extension d’un bras à quatre pattes",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/extension-d-un-bras-a-quatre-pattes-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, bras droit tendu devant, dos neutre et bassin stable."
+}

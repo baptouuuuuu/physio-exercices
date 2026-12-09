@@ -1,0 +1,18 @@
+{
+  "id": "etirement-des-ischio-jambiers-allonge",
+  "number": 79,
+  "name_fr": "Étirement des ischio-jambiers allongé",
+  "name_en": "",
+  "category": "stretching",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/etirement-des-ischio-jambiers-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, jambe levée avec l’aide d’une sangle, genou légèrement fléchi."
+}

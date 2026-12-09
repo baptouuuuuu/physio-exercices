@@ -1,0 +1,18 @@
+{
+  "id": "opposition-du-pouce",
+  "number": 40,
+  "name_fr": "Opposition du pouce",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/opposition-du-pouce-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main, pouce touchant la pulpe de l’annulaire, paume ouverte."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pas-lateral-avec-toucher-du-pied",
+  "number": 84,
+  "name_fr": "Pas latéral avec toucher du pied",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pas-lateral-avec-toucher-du-pied-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout en pas latéral, pied d’appel posé et autre pied venant toucher à côté."
+}

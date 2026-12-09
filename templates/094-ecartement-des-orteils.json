@@ -1,0 +1,18 @@
+{
+  "id": "ecartement-des-orteils",
+  "number": 94,
+  "name_fr": "Écartement des orteils",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/ecartement-des-orteils-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé au sol, orteils écartés sans soulever le pied."
+}

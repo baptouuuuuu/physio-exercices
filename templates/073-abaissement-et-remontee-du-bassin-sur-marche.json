@@ -1,0 +1,18 @@
+{
+  "id": "abaissement-et-remontee-du-bassin-sur-marche",
+  "number": 73,
+  "name_fr": "Abaissement et remontée du bassin sur marche",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/abaissement-et-remontee-du-bassin-sur-marche-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de côté sur une marche basse, jambe d’appui tendue et bassin relevé du côté de la jambe libre."
+}

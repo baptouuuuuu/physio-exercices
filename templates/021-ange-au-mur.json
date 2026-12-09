@@ -1,0 +1,18 @@
+{
+  "id": "ange-au-mur",
+  "number": 21,
+  "name_fr": "Ange au mur",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/ange-au-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos au mur, coudes pliés en cactus, avant-bras et dos proches du mur."
+}

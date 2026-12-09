@@ -1,0 +1,18 @@
+{
+  "id": "toucher-des-reperes-en-equilibre-unipodal",
+  "number": 72,
+  "name_fr": "Toucher des repères en équilibre unipodal",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/toucher-des-reperes-en-equilibre-unipodal-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en équilibre sur une jambe près d’un support, pied libre touchant un repère au sol devant."
+}

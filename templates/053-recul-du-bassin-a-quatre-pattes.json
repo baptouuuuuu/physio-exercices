@@ -1,0 +1,18 @@
+{
+  "id": "recul-du-bassin-a-quatre-pattes",
+  "number": 53,
+  "name_fr": "Recul du bassin à quatre pattes",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/recul-du-bassin-a-quatre-pattes-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, bassin reculé vers les talons et bras tendus devant."
+}

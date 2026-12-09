@@ -1,0 +1,18 @@
+{
+  "id": "maintien-de-rotation-externe-d-epaule-avec-pas-de-recul",
+  "number": 14,
+  "name_fr": "Maintien de rotation externe d’épaule avec pas de recul",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/maintien-de-rotation-externe-d-epaule-avec-pas-de-recul-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude contre le flanc et avant-bras tourné vers l’extérieur, élastique tendu par un pas de recul."
+}

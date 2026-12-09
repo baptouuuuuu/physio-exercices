@@ -1,0 +1,18 @@
+{
+  "id": "flexion-d-epaule-aidee-au-baton-allonge",
+  "number": 5,
+  "name_fr": "Flexion d’épaule aidée au bâton, allongé",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-d-epaule-aidee-au-baton-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le dos, bâton tenu à deux mains et bras amenés au-dessus de la tête."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "elevation-des-mollets-debout-genoux-flechis",
+  "number": 89,
+  "name_fr": "Élévation des mollets debout, genoux fléchis",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/elevation-des-mollets-debout-genoux-flechis-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout près d’un support, genoux fléchis et talons soulevés sur la pointe des pieds."
+}

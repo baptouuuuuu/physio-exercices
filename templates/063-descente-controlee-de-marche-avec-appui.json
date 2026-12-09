@@ -1,0 +1,18 @@
+{
+  "id": "descente-controlee-de-marche-avec-appui",
+  "number": 63,
+  "name_fr": "Descente contrôlée de marche avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/descente-controlee-de-marche-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur une marche basse, genou d’appui fléchi et talon opposé descendant vers le sol."
+}

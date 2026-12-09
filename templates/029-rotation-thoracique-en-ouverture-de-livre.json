@@ -1,0 +1,18 @@
+{
+  "id": "rotation-thoracique-en-ouverture-de-livre",
+  "number": 29,
+  "name_fr": "Rotation thoracique en ouverture de livre",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-thoracique-en-ouverture-de-livre-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, genoux fléchis superposés et bras supérieur ouvert vers l’arrière."
+}

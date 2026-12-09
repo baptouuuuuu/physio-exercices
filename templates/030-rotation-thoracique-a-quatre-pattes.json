@@ -1,0 +1,18 @@
+{
+  "id": "rotation-thoracique-a-quatre-pattes",
+  "number": 30,
+  "name_fr": "Rotation thoracique à quatre pattes",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-thoracique-a-quatre-pattes-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage à quatre pattes, une main derrière la tête et coude ouvert vers le plafond."
+}

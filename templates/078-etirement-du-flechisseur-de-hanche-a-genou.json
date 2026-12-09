@@ -1,0 +1,18 @@
+{
+  "id": "etirement-du-flechisseur-de-hanche-a-genou",
+  "number": 78,
+  "name_fr": "Étirement du fléchisseur de hanche à genou",
+  "name_en": "",
+  "category": "stretching",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/etirement-du-flechisseur-de-hanche-a-genou-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage en fente à genou, bassin doucement avancé, tronc droit et genou avant fléchi."
+}

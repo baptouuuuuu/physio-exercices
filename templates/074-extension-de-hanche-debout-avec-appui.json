@@ -1,0 +1,18 @@
+{
+  "id": "extension-de-hanche-debout-avec-appui",
+  "number": 74,
+  "name_fr": "Extension de hanche debout avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/extension-de-hanche-debout-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face à un support, jambe tendue légèrement en arrière et dos neutre."
+}

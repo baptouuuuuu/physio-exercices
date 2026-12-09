@@ -1,0 +1,10 @@
+{
+  "name": "physio-exercices",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Base libre d'exercices de kinésithérapie (images et descriptions), au format RepDB.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

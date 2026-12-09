@@ -1,0 +1,18 @@
+{
+  "id": "glisse-de-bras-sur-table",
+  "number": 2,
+  "name_fr": "Glissé de bras sur table",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/glisse-de-bras-sur-table-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis face à une table, bras tendu sur une serviette, main glissant vers l’avant."
+}

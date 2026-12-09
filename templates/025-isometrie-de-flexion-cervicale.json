@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-flexion-cervicale",
+  "number": 25,
+  "name_fr": "Isométrie de flexion cervicale",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-flexion-cervicale-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de profil, main sur le front, tête immobile exerçant une légère poussée."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-inclinaison-laterale-cervicale",
+  "number": 27,
+  "name_fr": "Isométrie d’inclinaison latérale cervicale",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-inclinaison-laterale-cervicale-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de face, paume sur la tempe et tête maintenue droite."
+}

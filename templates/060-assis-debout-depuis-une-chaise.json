@@ -1,0 +1,18 @@
+{
+  "id": "assis-debout-depuis-une-chaise",
+  "number": 60,
+  "name_fr": "Assis-debout depuis une chaise",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/assis-debout-depuis-une-chaise-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage se levant d’une chaise stable, pieds sous les genoux et tronc légèrement incliné."
+}

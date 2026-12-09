@@ -1,0 +1,18 @@
+{
+  "id": "flexion-de-hanche-debout-avec-appui",
+  "number": 75,
+  "name_fr": "Flexion de hanche debout avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/flexion-de-hanche-debout-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout face à un support, genou fléchi soulevé devant à hauteur confortable."
+}

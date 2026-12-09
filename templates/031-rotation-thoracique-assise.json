@@ -1,0 +1,18 @@
+{
+  "id": "rotation-thoracique-assise",
+  "number": 31,
+  "name_fr": "Rotation thoracique assise",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-thoracique-assise-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, bras croisés et tronc doucement tourné sur le côté, bassin face à l’avant."
+}

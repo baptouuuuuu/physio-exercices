@@ -1,0 +1,18 @@
+{
+  "id": "pince-laterale-isometrique",
+  "number": 43,
+  "name_fr": "Pince latérale isométrique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pince-laterale-isometrique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur sa main tenant une carte souple entre le côté du pouce et l’index."
+}

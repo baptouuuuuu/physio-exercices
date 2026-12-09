@@ -1,0 +1,18 @@
+{
+  "id": "balancement-des-genoux-allonge",
+  "number": 59,
+  "name_fr": "Balancement des genoux allongé",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/balancement-des-genoux-allonge-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis et rapprochés, inclinés doucement sur un côté."
+}

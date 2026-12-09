@@ -1,0 +1,18 @@
+{
+  "id": "marche-des-doigts-au-mur-en-diagonale",
+  "number": 4,
+  "name_fr": "Marche des doigts au mur en diagonale",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/marche-des-doigts-au-mur-en-diagonale-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de trois quarts face au mur, doigts au mur et bras levé en diagonale."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-rotation-externe-d-epaule",
+  "number": 7,
+  "name_fr": "Isométrie de rotation externe d’épaule",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-rotation-externe-d-epaule-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage de profil près d’un mur, coude plié contre le flanc et dos de la main pressé contre le mur."
+}

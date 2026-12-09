@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-flexion-du-coude",
+  "number": 44,
+  "name_fr": "Isométrie de flexion du coude",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-flexion-du-coude-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude fléchi près du corps, main opposée sur l’avant-bras pour résister."
+}

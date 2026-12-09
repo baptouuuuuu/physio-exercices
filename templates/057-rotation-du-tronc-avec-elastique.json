@@ -1,0 +1,18 @@
+{
+  "id": "rotation-du-tronc-avec-elastique",
+  "number": 57,
+  "name_fr": "Rotation du tronc avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-du-tronc-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de côté, bras tendus tenant un élastique, tronc tourné et bassin stable."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "froissement-de-serviette-avec-les-orteils",
+  "number": 92,
+  "name_fr": "Froissement de serviette avec les orteils",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/froissement-de-serviette-avec-les-orteils-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé sur une serviette, orteils recroquevillés pour la ramener."
+}

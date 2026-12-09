@@ -1,0 +1,18 @@
+{
+  "id": "exercice-du-pied-court",
+  "number": 93,
+  "name_fr": "Exercice du pied court",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/exercice-du-pied-court-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied au sol, voûte plantaire légèrement remontée et orteils détendus."
+}

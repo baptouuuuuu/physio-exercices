@@ -1,0 +1,18 @@
+{
+  "id": "inclinaison-laterale-cervicale-assise",
+  "number": 24,
+  "name_fr": "Inclinaison latérale cervicale assise",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/inclinaison-laterale-cervicale-assise-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, tête doucement inclinée vers une épaule, les deux épaules restant basses."
+}

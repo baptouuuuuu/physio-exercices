@@ -1,0 +1,18 @@
+{
+  "id": "releve-des-orteils-avec-appui-au-mur",
+  "number": 91,
+  "name_fr": "Relevé des orteils avec appui au mur",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/releve-des-orteils-avec-appui-au-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos proche du mur, talons au sol et avant des pieds soulevé."
+}

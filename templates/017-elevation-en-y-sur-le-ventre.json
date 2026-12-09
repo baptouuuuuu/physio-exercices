@@ -1,0 +1,18 @@
+{
+  "id": "elevation-en-y-sur-le-ventre",
+  "number": 17,
+  "name_fr": "Élévation en Y sur le ventre",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/elevation-en-y-sur-le-ventre-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le ventre, bras tendus en Y au-dessus de la tête, pouces vers le haut."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pompe-au-mur-avec-poussee-supplementaire",
+  "number": 13,
+  "name_fr": "Pompe au mur avec poussée supplémentaire",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/pompe-au-mur-avec-poussee-supplementaire-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face au mur, mains à hauteur d’épaules, bras presque tendus et haut du dos légèrement arrondi."
+}

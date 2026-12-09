@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-flexion-d-epaule",
+  "number": 9,
+  "name_fr": "Isométrie de flexion d’épaule",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-flexion-d-epaule-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face à un mur, coude fléchi et poing pressé contre le mur devant l’épaule."
+}

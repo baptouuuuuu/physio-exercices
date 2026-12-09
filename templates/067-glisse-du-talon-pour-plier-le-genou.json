@@ -1,0 +1,18 @@
+{
+  "id": "glisse-du-talon-pour-plier-le-genou",
+  "number": 67,
+  "name_fr": "Glissé du talon pour plier le genou",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/glisse-du-talon-pour-plier-le-genou-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, un talon glissant vers la fesse et genou fléchi."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-d-extension-du-coude",
+  "number": 45,
+  "name_fr": "Isométrie d’extension du coude",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-d-extension-du-coude-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, coude fléchi contre le flanc, autre main sous le poignet pour résister."
+}

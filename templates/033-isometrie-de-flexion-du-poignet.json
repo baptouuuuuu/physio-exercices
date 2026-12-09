@@ -1,0 +1,18 @@
+{
+  "id": "isometrie-de-flexion-du-poignet",
+  "number": 33,
+  "name_fr": "Isométrie de flexion du poignet",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_arms",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/isometrie-de-flexion-du-poignet-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis, avant-bras sur une table, paume vers le haut, autre main opposant une légère pression."
+}

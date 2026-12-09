@@ -1,0 +1,18 @@
+{
+  "id": "etirement-du-soleaire-genou-flechi-au-mur",
+  "number": 96,
+  "name_fr": "Étirement du soléaire genou fléchi au mur",
+  "name_en": "",
+  "category": "stretching",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/etirement-du-soleaire-genou-flechi-au-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage face au mur en fente basse, genou arrière fléchi et talon arrière au sol."
+}

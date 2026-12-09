@@ -1,0 +1,18 @@
+{
+  "id": "charniere-de-hanche-avec-contact-au-mur",
+  "number": 83,
+  "name_fr": "Charnière de hanche avec contact au mur",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "upper_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/charniere-de-hanche-avec-contact-au-mur-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout dos à un mur, hanches repoussées en arrière jusqu’au mur et dos neutre."
+}

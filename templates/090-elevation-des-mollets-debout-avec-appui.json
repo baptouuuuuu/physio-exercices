@@ -1,0 +1,18 @@
+{
+  "id": "elevation-des-mollets-debout-avec-appui",
+  "number": 90,
+  "name_fr": "Élévation des mollets debout avec appui",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "lower_legs",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/elevation-des-mollets-debout-avec-appui-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout face à un support, monté sur la pointe des deux pieds, jambes tendues."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rotation-active-cervicale-assise",
+  "number": 23,
+  "name_fr": "Rotation active cervicale assise",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "back",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/rotation-active-cervicale-assise-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis de trois quarts, épaules immobiles et tête tournée doucement sur le côté."
+}

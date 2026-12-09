@@ -1,0 +1,18 @@
+{
+  "id": "extension-d-epaule-avec-elastique",
+  "number": 20,
+  "name_fr": "Extension d’épaule avec élastique",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/extension-d-epaule-avec-elastique-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout de profil, bras tendu ramené vers l’arrière contre un élastique fixé devant."
+}

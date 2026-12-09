@@ -1,0 +1,18 @@
+{
+  "id": "glisse-de-talon-avec-gainage",
+  "number": 50,
+  "name_fr": "Glissé de talon avec gainage",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "core",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/glisse-de-talon-avec-gainage-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, une jambe tendue au sol après un glissé de talon, bassin stable."
+}

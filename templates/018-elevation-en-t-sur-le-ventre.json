@@ -1,0 +1,18 @@
+{
+  "id": "elevation-en-t-sur-le-ventre",
+  "number": 18,
+  "name_fr": "Élévation en T sur le ventre",
+  "name_en": "",
+  "category": "strength",
+  "body_part": "shoulders",
+  "equipment": "",
+  "primary_muscles": [],
+  "instructions_fr": [],
+  "instructions_en": [],
+  "images": {
+    "flat": {
+      "main": "images/flat/elevation-en-t-sur-le-ventre-main.webp"
+    }
+  },
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage allongé sur le ventre, bras écartés en T et soulevés de quelques centimètres."
+}
