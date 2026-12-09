@@ -4,13 +4,13 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 0/97 (0 %) | `░░░░░░░░░░░░░░░░░░░░` |
+| Images créées | 1/97 (1 %) | `░░░░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 0/97 (0 %) | `░░░░░░░░░░░░░░░░░░░░` |
 | Publiés dans `exercises.json` | 0/97 (0 %) | `░░░░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
-| 1 | [Pendulaire d’épaule](templates/001-pendulaire-d-epaule.json) | ⬜ | ⬜ | ⬜ |
+| 1 | [Pendulaire d’épaule](templates/001-pendulaire-d-epaule.json) | ✅ | ⬜ | ⬜ |
 | 2 | [Glissé de bras sur table](templates/002-glisse-de-bras-sur-table.json) | ⬜ | ⬜ | ⬜ |
 | 3 | [Marche des doigts au mur, flexion](templates/003-marche-des-doigts-au-mur-flexion.json) | ⬜ | ⬜ | ⬜ |
 | 4 | [Marche des doigts au mur en diagonale](templates/004-marche-des-doigts-au-mur-en-diagonale.json) | ⬜ | ⬜ | ⬜ |

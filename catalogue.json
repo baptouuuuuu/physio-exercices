@@ -16,7 +16,7 @@
       }
     },
     "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage debout, buste penché, une main appuyée sur une table et l’autre bras relâché pendant librement.",
-    "image_created": false,
+    "image_created": true,
     "text_complete": false,
     "published": false
   },

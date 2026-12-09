@@ -24,7 +24,9 @@ scripts/build.mjs     Génère exercises.json et PROGRESS.md
 1. **Choisir un exercice** non terminé dans [PROGRESS.md](PROGRESS.md) (colonne Image ou Fiche à ⬜).
 2. **Créer l'image**
    - Placez l'image de référence dans `reference/reference.png`.
-   - Fournissez-la à votre outil de génération avec le champ `prompt` de la fiche (il commence déjà par « Conserve l'identité visuelle et le personnage de l'image fournie. »).
+   - Fournissez-la à votre outil de génération avec le champ `prompt` de la fiche (il commence déjà par « Conserve l'identité visuelle et le personnage de l'image fournie. »). Comprenez l'image attendue pour chaque exercice et adaptez le prompt si besoin ; envoyez toujours l'image de référence **et** le prompt ensemble, dans le même message.
+   - Si l'exercice est un mouvement, générez 2 ou 3 images montrant les phases du mouvement (position de départ, phase intermédiaire, fin), puis assemblez-les côte à côte en une seule image composite affichée simultanément.
+   - Vérifiez visuellement chaque image générée : si elle ne correspond pas à l'exercice attendu, régénérez-la.
    - Enregistrez le résultat en **WebP** sous `images/flat/<id>-main.webp` (`<id>` = champ `id` de la fiche ; chemin exact dans `images.flat.main`). Même cadrage et même fond pour toutes les images.
 3. **Rédiger la fiche** `templates/NNN-<id>.json` :
 
