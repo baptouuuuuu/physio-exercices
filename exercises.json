@@ -1,6 +1,33 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 0,
-  "exercises": []
+  "count": 1,
+  "exercises": [
+    {
+      "id": "pendulaire-d-epaule",
+      "name_fr": "Pendulaire d’épaule",
+      "name_en": "Shoulder Pendulum",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid",
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Penchez le tronc en prenant appui d’une main sur une table, laissez l’autre bras détendu vers le sol puis balancez-le doucement d’avant en arrière.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lean forward with one hand supported on a table, let the other arm hang relaxed, then gently swing it forward and back.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/pendulaire-d-epaule-main.webp"
+        }
+      }
+    }
+  ]
 }

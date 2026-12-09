@@ -2,17 +2,28 @@
   "id": "bascule-du-bassin-allonge",
   "number": 49,
   "name_fr": "Bascule du bassin allongé",
-  "name_en": "",
+  "name_en": "Supine Pelvic Tilt",
   "category": "strength",
   "body_part": "core",
   "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "primary_muscles": [
+    "transversus_abdominis",
+    "rectus_abdominis"
+  ],
+  "instructions_fr": [
+    "Allongé genoux fléchis, basculez doucement le bassin pour rapprocher le bas du dos du sol, puis relâchez vers la position neutre.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "Lie with your knees bent and gently tilt your pelvis to bring your lower back toward the floor, then release to neutral.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/bascule-du-bassin-allonge-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin basculé pour aplatir doucement les lombaires."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage sur le dos, genoux fléchis, bassin basculé pour aplatir doucement les lombaires. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : phase active du mouvement; panneau droit : retour contrôlé à la position initiale. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

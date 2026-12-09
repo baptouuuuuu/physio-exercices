@@ -2,17 +2,28 @@
   "id": "froissement-de-serviette-avec-les-orteils",
   "number": 92,
   "name_fr": "Froissement de serviette avec les orteils",
-  "name_en": "",
+  "name_en": "Towel Scrunch with Toes",
   "category": "strength",
   "body_part": "lower_legs",
-  "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "equipment": "towel",
+  "primary_muscles": [
+    "flexor_digitorum_brevis",
+    "intrinsic_foot_muscles"
+  ],
+  "instructions_fr": [
+    "Pied posé sur une serviette, repliez les orteils pour tirer le tissu vers vous sans faire glisser le talon.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "Place your foot on a towel and curl your toes to draw the fabric toward you without sliding your heel.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/froissement-de-serviette-avec-les-orteils-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé sur une serviette, orteils recroquevillés pour la ramener."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Gros plan sur son pied posé sur une serviette, orteils recroquevillés pour la ramener. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : phase active du mouvement; panneau droit : retour contrôlé à la position initiale. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Matériel exact : towel. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

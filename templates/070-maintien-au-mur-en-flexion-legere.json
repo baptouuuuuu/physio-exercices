@@ -2,17 +2,28 @@
   "id": "maintien-au-mur-en-flexion-legere",
   "number": 70,
   "name_fr": "Maintien au mur en flexion légère",
-  "name_en": "",
+  "name_en": "Shallow Wall Sit",
   "category": "strength",
   "body_part": "upper_legs",
   "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "primary_muscles": [
+    "quadriceps",
+    "gluteus_maximus"
+  ],
+  "instructions_fr": [
+    "Dos au mur, faites glisser le bassin légèrement vers le bas avec les genoux modérément fléchis, maintenez une posture confortable puis remontez.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "With your back against the wall, slide your hips slightly down with your knees gently bent, hold comfortably, then rise.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/maintien-au-mur-en-flexion-legere-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage dos au mur en position assise haute, genoux modérément fléchis et pieds au sol."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage dos au mur en position assise haute, genoux modérément fléchis et pieds au sol. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : installation sans effort; panneau central : maintien de la position et légère contraction isométrique, sans mouvement articulaire; panneau droit : relâchement. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

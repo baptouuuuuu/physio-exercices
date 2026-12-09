@@ -2,17 +2,27 @@
   "id": "flexion-dorsale-de-cheville-avec-elastique",
   "number": 86,
   "name_fr": "Flexion dorsale de cheville avec élastique",
-  "name_en": "",
+  "name_en": "Ankle Dorsiflexion with Resistance Band",
   "category": "strength",
   "body_part": "lower_legs",
-  "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "equipment": "band",
+  "primary_muscles": [
+    "tibialis_anterior"
+  ],
+  "instructions_fr": [
+    "Jambe tendue et élastique autour du pied, ramenez les orteils vers le tibia contre la tension, puis revenez lentement.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "With your leg extended and the band around your foot, pull your toes toward your shin against the resistance, then return slowly.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/flexion-dorsale-de-cheville-avec-elastique-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambe tendue, pied ramené vers le tibia contre un élastique fixé devant."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage assis jambe tendue, pied ramené vers le tibia contre un élastique fixé devant. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : phase active du mouvement; panneau droit : retour contrôlé à la position initiale. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Matériel exact : band. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

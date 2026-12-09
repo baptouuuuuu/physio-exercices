@@ -2,17 +2,28 @@
   "id": "coquillage-couche-sur-le-cote",
   "number": 80,
   "name_fr": "Coquillage couché sur le côté",
-  "name_en": "",
+  "name_en": "Side-Lying Clamshell",
   "category": "strength",
   "body_part": "upper_legs",
   "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "primary_muscles": [
+    "gluteus_medius",
+    "gluteus_minimus"
+  ],
+  "instructions_fr": [
+    "Couché sur le côté, gardez les pieds joints et le bassin immobile, puis ouvrez le genou supérieur sans rouler le tronc.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "Lie on your side with your feet together and pelvis still; open your top knee without rolling your trunk.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/coquillage-couche-sur-le-cote-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, pieds joints, genou supérieur ouvert et bassin stable."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage couché sur le côté, pieds joints, genou supérieur ouvert et bassin stable. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : phase active du mouvement; panneau droit : retour contrôlé à la position initiale. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }

@@ -2,17 +2,28 @@
   "id": "assis-debout-depuis-une-chaise",
   "number": 60,
   "name_fr": "Assis-debout depuis une chaise",
-  "name_en": "",
+  "name_en": "Sit to Stand from a Chair",
   "category": "strength",
   "body_part": "upper_legs",
   "equipment": "",
-  "primary_muscles": [],
-  "instructions_fr": [],
-  "instructions_en": [],
+  "primary_muscles": [
+    "quadriceps",
+    "gluteus_maximus"
+  ],
+  "instructions_fr": [
+    "Assis au bord d’une chaise stable, penchez légèrement le tronc, poussez dans les pieds pour vous lever puis rasseyez-vous lentement.",
+    "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+    "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+  ],
+  "instructions_en": [
+    "Sit near the front of a stable chair, lean your trunk slightly forward, push through your feet to stand, then sit down slowly.",
+    "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+    "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+  ],
   "images": {
     "flat": {
       "main": "images/flat/assis-debout-depuis-une-chaise-main.webp"
     }
   },
-  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage se levant d’une chaise stable, pieds sous les genoux et tronc légèrement incliné."
+  "prompt": "Conserve l’identité visuelle et le personnage de l’image fournie. Personnage se levant d’une chaise stable, pieds sous les genoux et tronc légèrement incliné. Crée une illustration pédagogique en triptyque horizontal de trois panneaux clairement distincts. Panneau gauche : position de départ; panneau central : phase active du mouvement; panneau droit : retour contrôlé à la position initiale. Le panneau central doit montrer exactement la posture décrite, avec le bon côté, les bons appuis et le matériel indiqué. Aucun accessoire dans les mains; utilise uniquement le mur, le sol ou le support explicitement décrit. Garde le tronc et les articulations non ciblées stables. Conserve dans les trois panneaux le même personnage, ses vêtements, ses proportions, le même angle de vue et un fond clair épuré. Cadre entièrement la zone travaillée et ne masque ni les mains, ni les pieds, ni les appuis ou accessoires. N’ajoute aucun équipement absent de la description; anatomie naturelle, aucun membre dupliqué, aucun texte, logo ou décoration."
 }
