@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 4,
+  "count": 5,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -126,6 +126,38 @@
           ]
         }
       }
+    },
+    {
+      "id": "flexion-d-epaule-aidee-au-baton-allonge",
+      "name_fr": "Flexion d’épaule aidée au bâton, allongé",
+      "name_en": "Assisted Shoulder Flexion with a Stick (Lying)",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid",
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Allongez-vous sur le dos, tenez un bâton à deux mains et aidez le bras concerné à monter au-dessus de la tête dans une amplitude confortable.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie on your back, hold a stick with both hands, and use the other arm to guide the target arm overhead within a comfortable range.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/flexion-d-epaule-aidee-au-baton-allonge-01.webp",
+          "frames": [
+            "images/flat/flexion-d-epaule-aidee-au-baton-allonge-01.webp",
+            "images/flat/flexion-d-epaule-aidee-au-baton-allonge-02.webp",
+            "images/flat/flexion-d-epaule-aidee-au-baton-allonge-03.webp"
+          ]
+        }
+      },
+      "equipment": "stick"
     }
   ]
 }
