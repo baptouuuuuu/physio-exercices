@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 11,
+  "count": 12,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -337,6 +337,36 @@
             "images/flat/placement-des-omoplates-debout-01.webp",
             "images/flat/placement-des-omoplates-debout-02.webp",
             "images/flat/placement-des-omoplates-debout-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "poussee-du-dentele-anterieur-allonge",
+      "name_fr": "Poussée du dentelé antérieur, allongé",
+      "name_en": "Supine Serratus Punch",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "serratus_anterior"
+      ],
+      "instructions_fr": [
+        "Allongé sur le dos, tendez le bras vers le plafond et décollez légèrement l’omoplate du sol sans plier le coude, puis reposez-la.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie on your back and reach one arm toward the ceiling; lift the shoulder blade slightly without bending your elbow, then lower it.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/poussee-du-dentele-anterieur-allonge-01.webp",
+          "frames": [
+            "images/flat/poussee-du-dentele-anterieur-allonge-01.webp",
+            "images/flat/poussee-du-dentele-anterieur-allonge-02.webp",
+            "images/flat/poussee-du-dentele-anterieur-allonge-03.webp"
           ]
         }
       }
