@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 9,
+  "count": 10,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -276,6 +276,36 @@
             "images/flat/isometrie-de-flexion-d-epaule-01.webp",
             "images/flat/isometrie-de-flexion-d-epaule-02.webp",
             "images/flat/isometrie-de-flexion-d-epaule-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-d-abduction-d-epaule",
+      "name_fr": "Isométrie d’abduction d’épaule",
+      "name_en": "Isometric Shoulder Abduction",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid"
+      ],
+      "instructions_fr": [
+        "Bras le long du corps, poussez doucement le côté du bras contre le mur sans incliner le tronc, puis relâchez.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "With your arm by your side, gently press its outer side into the wall without leaning your trunk, then release.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-d-abduction-d-epaule-01.webp",
+          "frames": [
+            "images/flat/isometrie-d-abduction-d-epaule-01.webp",
+            "images/flat/isometrie-d-abduction-d-epaule-02.webp",
+            "images/flat/isometrie-d-abduction-d-epaule-03.webp"
           ]
         }
       }

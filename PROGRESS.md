@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 9/97 (9 %) | `██░░░░░░░░░░░░░░░░░░` |
+| Images créées | 10/97 (10 %) | `██░░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 9/97 (9 %) | `██░░░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 10/97 (10 %) | `██░░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -19,7 +19,7 @@
 | 7 | [Isométrie de rotation externe d’épaule](templates/007-isometrie-de-rotation-externe-d-epaule.json) | ✅ | ✅ | ✅ |
 | 8 | [Isométrie de rotation interne d’épaule](templates/008-isometrie-de-rotation-interne-d-epaule.json) | ✅ | ✅ | ✅ |
 | 9 | [Isométrie de flexion d’épaule](templates/009-isometrie-de-flexion-d-epaule.json) | ✅ | ✅ | ✅ |
-| 10 | [Isométrie d’abduction d’épaule](templates/010-isometrie-d-abduction-d-epaule.json) | ⬜ | ✅ | ⬜ |
+| 10 | [Isométrie d’abduction d’épaule](templates/010-isometrie-d-abduction-d-epaule.json) | ✅ | ✅ | ✅ |
 | 11 | [Placement des omoplates debout](templates/011-placement-des-omoplates-debout.json) | ⬜ | ✅ | ⬜ |
 | 12 | [Poussée du dentelé antérieur, allongé](templates/012-poussee-du-dentele-anterieur-allonge.json) | ⬜ | ✅ | ⬜ |
 | 13 | [Pompe au mur avec poussée supplémentaire](templates/013-pompe-au-mur-avec-poussee-supplementaire.json) | ⬜ | ✅ | ⬜ |
