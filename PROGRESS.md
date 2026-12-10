@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 13/97 (13 %) | `███░░░░░░░░░░░░░░░░░` |
+| Images créées | 14/97 (14 %) | `███░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 13/97 (13 %) | `███░░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 14/97 (14 %) | `███░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -23,7 +23,7 @@
 | 11 | [Placement des omoplates debout](templates/011-placement-des-omoplates-debout.json) | ✅ | ✅ | ✅ |
 | 12 | [Poussée du dentelé antérieur, allongé](templates/012-poussee-du-dentele-anterieur-allonge.json) | ✅ | ✅ | ✅ |
 | 13 | [Pompe au mur avec poussée supplémentaire](templates/013-pompe-au-mur-avec-poussee-supplementaire.json) | ✅ | ✅ | ✅ |
-| 14 | [Maintien de rotation externe d’épaule avec pas de recul](templates/014-maintien-de-rotation-externe-d-epaule-avec-pas-de-recul.json) | ⬜ | ✅ | ⬜ |
+| 14 | [Maintien de rotation externe d’épaule avec pas de recul](templates/014-maintien-de-rotation-externe-d-epaule-avec-pas-de-recul.json) | ✅ | ✅ | ✅ |
 | 15 | [Rotation interne d’épaule avec élastique](templates/015-rotation-interne-d-epaule-avec-elastique.json) | ⬜ | ✅ | ⬜ |
 | 16 | [Tirage horizontal assis avec élastique](templates/016-tirage-horizontal-assis-avec-elastique.json) | ⬜ | ✅ | ⬜ |
 | 17 | [Élévation en Y sur le ventre](templates/017-elevation-en-y-sur-le-ventre.json) | ⬜ | ✅ | ⬜ |
