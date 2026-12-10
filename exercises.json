@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 14,
+  "count": 15,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -428,6 +428,37 @@
             "images/flat/maintien-de-rotation-externe-d-epaule-avec-pas-de-recul-01.webp",
             "images/flat/maintien-de-rotation-externe-d-epaule-avec-pas-de-recul-02.webp",
             "images/flat/maintien-de-rotation-externe-d-epaule-avec-pas-de-recul-03.webp"
+          ]
+        }
+      },
+      "equipment": "band"
+    },
+    {
+      "id": "rotation-interne-d-epaule-avec-elastique",
+      "name_fr": "Rotation interne d’épaule avec élastique",
+      "name_en": "Shoulder Internal Rotation with Resistance Band",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Coude plié contre le flanc, tirez l’élastique en ramenant l’avant-bras vers le ventre sans tourner le tronc.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "With your elbow bent at your side, pull the band by bringing your forearm toward your stomach without rotating your trunk.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/rotation-interne-d-epaule-avec-elastique-01.webp",
+          "frames": [
+            "images/flat/rotation-interne-d-epaule-avec-elastique-01.webp",
+            "images/flat/rotation-interne-d-epaule-avec-elastique-02.webp",
+            "images/flat/rotation-interne-d-epaule-avec-elastique-03.webp"
           ]
         }
       },
