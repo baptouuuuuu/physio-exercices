@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 6,
+  "count": 7,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -189,6 +189,36 @@
         }
       },
       "equipment": "stick"
+    },
+    {
+      "id": "isometrie-de-rotation-externe-d-epaule",
+      "name_fr": "Isométrie de rotation externe d’épaule",
+      "name_en": "Isometric Shoulder External Rotation",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Coude plié contre le flanc, poussez doucement le dos de la main contre le mur sans laisser le bras bouger, puis relâchez.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "With your elbow bent at your side, gently press the back of your hand into the wall without moving your arm, then release.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-de-rotation-externe-d-epaule-01.webp",
+          "frames": [
+            "images/flat/isometrie-de-rotation-externe-d-epaule-01.webp",
+            "images/flat/isometrie-de-rotation-externe-d-epaule-02.webp",
+            "images/flat/isometrie-de-rotation-externe-d-epaule-03.webp"
+          ]
+        }
+      }
     }
   ]
 }

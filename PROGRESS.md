@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 6/97 (6 %) | `█░░░░░░░░░░░░░░░░░░░` |
+| Images créées | 7/97 (7 %) | `█░░░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 6/97 (6 %) | `█░░░░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 7/97 (7 %) | `█░░░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -16,7 +16,7 @@
 | 4 | [Marche des doigts au mur en diagonale](templates/004-marche-des-doigts-au-mur-en-diagonale.json) | ✅ | ✅ | ✅ |
 | 5 | [Flexion d’épaule aidée au bâton, allongé](templates/005-flexion-d-epaule-aidee-au-baton-allonge.json) | ✅ | ✅ | ✅ |
 | 6 | [Rotation externe aidée au bâton](templates/006-rotation-externe-aidee-au-baton.json) | ✅ | ✅ | ✅ |
-| 7 | [Isométrie de rotation externe d’épaule](templates/007-isometrie-de-rotation-externe-d-epaule.json) | ⬜ | ✅ | ⬜ |
+| 7 | [Isométrie de rotation externe d’épaule](templates/007-isometrie-de-rotation-externe-d-epaule.json) | ✅ | ✅ | ✅ |
 | 8 | [Isométrie de rotation interne d’épaule](templates/008-isometrie-de-rotation-interne-d-epaule.json) | ⬜ | ✅ | ⬜ |
 | 9 | [Isométrie de flexion d’épaule](templates/009-isometrie-de-flexion-d-epaule.json) | ⬜ | ✅ | ⬜ |
 | 10 | [Isométrie d’abduction d’épaule](templates/010-isometrie-d-abduction-d-epaule.json) | ⬜ | ✅ | ⬜ |
