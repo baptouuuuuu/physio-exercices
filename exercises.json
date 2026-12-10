@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 8,
+  "count": 9,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -246,6 +246,36 @@
             "images/flat/isometrie-de-rotation-interne-d-epaule-01.webp",
             "images/flat/isometrie-de-rotation-interne-d-epaule-02.webp",
             "images/flat/isometrie-de-rotation-interne-d-epaule-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-de-flexion-d-epaule",
+      "name_fr": "Isométrie de flexion d’épaule",
+      "name_en": "Isometric Shoulder Flexion",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "deltoid"
+      ],
+      "instructions_fr": [
+        "Face au mur, placez le poing devant l’épaule et poussez doucement vers l’avant sans déplacer le bras, puis relâchez.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Facing the wall, place your fist in front of your shoulder and gently press forward without moving your arm, then release.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-de-flexion-d-epaule-01.webp",
+          "frames": [
+            "images/flat/isometrie-de-flexion-d-epaule-01.webp",
+            "images/flat/isometrie-de-flexion-d-epaule-02.webp",
+            "images/flat/isometrie-de-flexion-d-epaule-03.webp"
           ]
         }
       }
