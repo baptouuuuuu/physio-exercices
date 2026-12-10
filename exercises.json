@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 12,
+  "count": 13,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -367,6 +367,37 @@
             "images/flat/poussee-du-dentele-anterieur-allonge-01.webp",
             "images/flat/poussee-du-dentele-anterieur-allonge-02.webp",
             "images/flat/poussee-du-dentele-anterieur-allonge-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pompe-au-mur-avec-poussee-supplementaire",
+      "name_fr": "Pompe au mur avec poussée supplémentaire",
+      "name_en": "Wall Push-Up Plus",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "serratus_anterior",
+        "pectoralis_major"
+      ],
+      "instructions_fr": [
+        "Mains au mur à hauteur des épaules, pliez légèrement les coudes puis poussez le mur pour écarter les omoplates sans arrondir excessivement le dos.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Place your hands on the wall at shoulder height, bend your elbows slightly, then push the wall away to spread your shoulder blades without over-rounding your back.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/pompe-au-mur-avec-poussee-supplementaire-01.webp",
+          "frames": [
+            "images/flat/pompe-au-mur-avec-poussee-supplementaire-01.webp",
+            "images/flat/pompe-au-mur-avec-poussee-supplementaire-02.webp",
+            "images/flat/pompe-au-mur-avec-poussee-supplementaire-03.webp"
           ]
         }
       }
