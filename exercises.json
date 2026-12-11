@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 18,
+  "count": 19,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -555,6 +555,36 @@
             "images/flat/elevation-en-t-sur-le-ventre-01.webp",
             "images/flat/elevation-en-t-sur-le-ventre-02.webp",
             "images/flat/elevation-en-t-sur-le-ventre-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rotation-externe-d-epaule-couche-sur-le-cote",
+      "name_fr": "Rotation externe d’épaule couché sur le côté",
+      "name_en": "Side-Lying Shoulder External Rotation",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "rotator_cuff"
+      ],
+      "instructions_fr": [
+        "Couché sur le côté, gardez le coude supérieur contre le flanc et faites pivoter l’avant-bras vers le plafond, puis redescendez lentement.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie on your side with your top elbow against your body; rotate your forearm toward the ceiling, then lower it slowly.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-01.webp",
+          "frames": [
+            "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-01.webp",
+            "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-02.webp",
+            "images/flat/rotation-externe-d-epaule-couche-sur-le-cote-03.webp"
           ]
         }
       }

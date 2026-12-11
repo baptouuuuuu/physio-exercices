@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 18/97 (19 %) | `████░░░░░░░░░░░░░░░░` |
+| Images créées | 19/97 (20 %) | `████░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 18/97 (19 %) | `████░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 19/97 (20 %) | `████░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -28,7 +28,7 @@
 | 16 | [Tirage horizontal assis avec élastique](templates/016-tirage-horizontal-assis-avec-elastique.json) | ✅ | ✅ | ✅ |
 | 17 | [Élévation en Y sur le ventre](templates/017-elevation-en-y-sur-le-ventre.json) | ✅ | ✅ | ✅ |
 | 18 | [Élévation en T sur le ventre](templates/018-elevation-en-t-sur-le-ventre.json) | ✅ | ✅ | ✅ |
-| 19 | [Rotation externe d’épaule couché sur le côté](templates/019-rotation-externe-d-epaule-couche-sur-le-cote.json) | ⬜ | ✅ | ⬜ |
+| 19 | [Rotation externe d’épaule couché sur le côté](templates/019-rotation-externe-d-epaule-couche-sur-le-cote.json) | ✅ | ✅ | ✅ |
 | 20 | [Extension d’épaule avec élastique](templates/020-extension-d-epaule-avec-elastique.json) | ⬜ | ✅ | ⬜ |
 | 21 | [Ange au mur](templates/021-ange-au-mur.json) | ⬜ | ✅ | ⬜ |
 | 22 | [Rétraction cervicale du menton](templates/022-retraction-cervicale-du-menton.json) | ⬜ | ✅ | ⬜ |
