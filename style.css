@@ -52,7 +52,7 @@ select { color: #50665a; border: 1px solid #e1e9e2; border-radius: 9px; padding:
 .card-visual { height: 142px; background: #f1f5ef; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; overflow: hidden; }
 .card-animation { width: 100%; height: 100%; overflow: hidden; }
 .card-frame-track { display: flex; width: 300%; height: 100%; }
-.card-frame-track.is-animated { animation: exercise-frames 6s steps(1, end) infinite; }
+.card-frame-track.is-animated { animation: exercise-frames 3s steps(1, end) infinite; }
 .card-frame-track img { flex: 0 0 33.3333%; width: 33.3333%; height: 100%; object-fit: contain; }
 .card:hover .card-frame-track, .card:focus-visible .card-frame-track { animation-play-state: paused; }
 @keyframes exercise-frames {
