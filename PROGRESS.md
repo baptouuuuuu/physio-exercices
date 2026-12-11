@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 17/97 (18 %) | `████░░░░░░░░░░░░░░░░` |
+| Images créées | 18/97 (19 %) | `████░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 17/97 (18 %) | `████░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 18/97 (19 %) | `████░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -27,7 +27,7 @@
 | 15 | [Rotation interne d’épaule avec élastique](templates/015-rotation-interne-d-epaule-avec-elastique.json) | ✅ | ✅ | ✅ |
 | 16 | [Tirage horizontal assis avec élastique](templates/016-tirage-horizontal-assis-avec-elastique.json) | ✅ | ✅ | ✅ |
 | 17 | [Élévation en Y sur le ventre](templates/017-elevation-en-y-sur-le-ventre.json) | ✅ | ✅ | ✅ |
-| 18 | [Élévation en T sur le ventre](templates/018-elevation-en-t-sur-le-ventre.json) | ⬜ | ✅ | ⬜ |
+| 18 | [Élévation en T sur le ventre](templates/018-elevation-en-t-sur-le-ventre.json) | ✅ | ✅ | ✅ |
 | 19 | [Rotation externe d’épaule couché sur le côté](templates/019-rotation-externe-d-epaule-couche-sur-le-cote.json) | ⬜ | ✅ | ⬜ |
 | 20 | [Extension d’épaule avec élastique](templates/020-extension-d-epaule-avec-elastique.json) | ⬜ | ✅ | ⬜ |
 | 21 | [Ange au mur](templates/021-ange-au-mur.json) | ⬜ | ✅ | ⬜ |

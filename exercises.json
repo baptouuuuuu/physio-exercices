@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 17,
+  "count": 18,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -523,6 +523,38 @@
             "images/flat/elevation-en-y-sur-le-ventre-01.webp",
             "images/flat/elevation-en-y-sur-le-ventre-02.webp",
             "images/flat/elevation-en-y-sur-le-ventre-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "elevation-en-t-sur-le-ventre",
+      "name_fr": "Élévation en T sur le ventre",
+      "name_en": "Prone T Raise",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "trapezius",
+        "rhomboids",
+        "deltoid"
+      ],
+      "instructions_fr": [
+        "Allongé sur le ventre, écartez les bras en T et soulevez-les légèrement en gardant le cou détendu, puis redescendez.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie face down, extend your arms in a T, and lift them slightly while keeping your neck relaxed, then lower them.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/elevation-en-t-sur-le-ventre-01.webp",
+          "frames": [
+            "images/flat/elevation-en-t-sur-le-ventre-01.webp",
+            "images/flat/elevation-en-t-sur-le-ventre-02.webp",
+            "images/flat/elevation-en-t-sur-le-ventre-03.webp"
           ]
         }
       }
