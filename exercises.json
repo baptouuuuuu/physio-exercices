@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 15,
+  "count": 16,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -459,6 +459,38 @@
             "images/flat/rotation-interne-d-epaule-avec-elastique-01.webp",
             "images/flat/rotation-interne-d-epaule-avec-elastique-02.webp",
             "images/flat/rotation-interne-d-epaule-avec-elastique-03.webp"
+          ]
+        }
+      },
+      "equipment": "band"
+    },
+    {
+      "id": "tirage-horizontal-assis-avec-elastique",
+      "name_fr": "Tirage horizontal assis avec élastique",
+      "name_en": "Seated Resistance-Band Row",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "rhomboids",
+        "latissimus_dorsi"
+      ],
+      "instructions_fr": [
+        "Assis jambes allongées, tenez l’élastique et tirez les coudes vers l’arrière près du corps en rapprochant les omoplates.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit with your legs extended, hold the band, and draw your elbows back close to your body while gently bringing your shoulder blades together.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/tirage-horizontal-assis-avec-elastique-01.webp",
+          "frames": [
+            "images/flat/tirage-horizontal-assis-avec-elastique-01.webp",
+            "images/flat/tirage-horizontal-assis-avec-elastique-02.webp",
+            "images/flat/tirage-horizontal-assis-avec-elastique-03.webp"
           ]
         }
       },

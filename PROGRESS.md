@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 15/97 (15 %) | `███░░░░░░░░░░░░░░░░░` |
+| Images créées | 16/97 (16 %) | `███░░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 15/97 (15 %) | `███░░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 16/97 (16 %) | `███░░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -25,7 +25,7 @@
 | 13 | [Pompe au mur avec poussée supplémentaire](templates/013-pompe-au-mur-avec-poussee-supplementaire.json) | ✅ | ✅ | ✅ |
 | 14 | [Maintien de rotation externe d’épaule avec pas de recul](templates/014-maintien-de-rotation-externe-d-epaule-avec-pas-de-recul.json) | ✅ | ✅ | ✅ |
 | 15 | [Rotation interne d’épaule avec élastique](templates/015-rotation-interne-d-epaule-avec-elastique.json) | ✅ | ✅ | ✅ |
-| 16 | [Tirage horizontal assis avec élastique](templates/016-tirage-horizontal-assis-avec-elastique.json) | ⬜ | ✅ | ⬜ |
+| 16 | [Tirage horizontal assis avec élastique](templates/016-tirage-horizontal-assis-avec-elastique.json) | ✅ | ✅ | ✅ |
 | 17 | [Élévation en Y sur le ventre](templates/017-elevation-en-y-sur-le-ventre.json) | ⬜ | ✅ | ⬜ |
 | 18 | [Élévation en T sur le ventre](templates/018-elevation-en-t-sur-le-ventre.json) | ⬜ | ✅ | ⬜ |
 | 19 | [Rotation externe d’épaule couché sur le côté](templates/019-rotation-externe-d-epaule-couche-sur-le-cote.json) | ⬜ | ✅ | ⬜ |
