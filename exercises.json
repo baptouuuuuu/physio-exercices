@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 16,
+  "count": 17,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -495,6 +495,37 @@
         }
       },
       "equipment": "band"
+    },
+    {
+      "id": "elevation-en-y-sur-le-ventre",
+      "name_fr": "Élévation en Y sur le ventre",
+      "name_en": "Prone Y Raise",
+      "category": "strength",
+      "body_part": "shoulders",
+      "primary_muscles": [
+        "trapezius",
+        "deltoid"
+      ],
+      "instructions_fr": [
+        "Allongé sur le ventre, levez légèrement les bras tendus en diagonale en Y, pouces vers le plafond, puis redescendez avec contrôle.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie face down and raise your straight arms slightly in a Y shape with thumbs pointing up, then lower them with control.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/elevation-en-y-sur-le-ventre-01.webp",
+          "frames": [
+            "images/flat/elevation-en-y-sur-le-ventre-01.webp",
+            "images/flat/elevation-en-y-sur-le-ventre-02.webp",
+            "images/flat/elevation-en-y-sur-le-ventre-03.webp"
+          ]
+        }
+      }
     }
   ]
 }
