@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 27,
+  "count": 28,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -833,6 +833,36 @@
             "images/flat/isometrie-d-inclinaison-laterale-cervicale-01.webp",
             "images/flat/isometrie-d-inclinaison-laterale-cervicale-02.webp",
             "images/flat/isometrie-d-inclinaison-laterale-cervicale-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "extension-thoracique-sur-dossier",
+      "name_fr": "Extension thoracique sur dossier",
+      "name_en": "Seated Thoracic Extension over Chair",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "erector_spinae"
+      ],
+      "instructions_fr": [
+        "Assis, placez le haut du dos contre le dossier et étendez doucement le thorax par-dessus celui-ci sans forcer la nuque.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit with the chair back against your upper back and gently extend your thoracic spine over it without forcing your neck.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/extension-thoracique-sur-dossier-01.webp",
+          "frames": [
+            "images/flat/extension-thoracique-sur-dossier-01.webp",
+            "images/flat/extension-thoracique-sur-dossier-02.webp",
+            "images/flat/extension-thoracique-sur-dossier-03.webp"
           ]
         }
       }
