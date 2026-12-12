@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 32/97 (33 %) | `███████░░░░░░░░░░░░░` |
+| Images créées | 33/97 (34 %) | `███████░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 32/97 (33 %) | `███████░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 33/97 (34 %) | `███████░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -42,7 +42,7 @@
 | 30 | [Rotation thoracique à quatre pattes](templates/030-rotation-thoracique-a-quatre-pattes.json) | ✅ | ✅ | ✅ |
 | 31 | [Rotation thoracique assise](templates/031-rotation-thoracique-assise.json) | ✅ | ✅ | ✅ |
 | 32 | [Maintien postural contre un mur](templates/032-maintien-postural-contre-un-mur.json) | ✅ | ✅ | ✅ |
-| 33 | [Isométrie de flexion du poignet](templates/033-isometrie-de-flexion-du-poignet.json) | ⬜ | ✅ | ⬜ |
+| 33 | [Isométrie de flexion du poignet](templates/033-isometrie-de-flexion-du-poignet.json) | ✅ | ✅ | ✅ |
 | 34 | [Isométrie d’extension du poignet](templates/034-isometrie-d-extension-du-poignet.json) | ⬜ | ✅ | ⬜ |
 | 35 | [Flexion excentrique du poignet avec haltère](templates/035-flexion-excentrique-du-poignet-avec-haltere.json) | ⬜ | ✅ | ⬜ |
 | 36 | [Extension excentrique du poignet avec haltère](templates/036-extension-excentrique-du-poignet-avec-haltere.json) | ⬜ | ✅ | ⬜ |
