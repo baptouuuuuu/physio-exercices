@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 25,
+  "count": 26,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -771,6 +771,37 @@
             "images/flat/isometrie-de-flexion-cervicale-01.webp",
             "images/flat/isometrie-de-flexion-cervicale-02.webp",
             "images/flat/isometrie-de-flexion-cervicale-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-d-extension-cervicale",
+      "name_fr": "Isométrie d’extension cervicale",
+      "name_en": "Isometric Neck Extension",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "splenius",
+        "trapezius"
+      ],
+      "instructions_fr": [
+        "Placez les mains derrière la tête et poussez doucement l’arrière du crâne contre elles sans basculer la tête.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Place your hands behind your head and gently press the back of your head into them without tipping your head.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-d-extension-cervicale-01.webp",
+          "frames": [
+            "images/flat/isometrie-d-extension-cervicale-01.webp",
+            "images/flat/isometrie-d-extension-cervicale-02.webp",
+            "images/flat/isometrie-d-extension-cervicale-03.webp"
           ]
         }
       }
