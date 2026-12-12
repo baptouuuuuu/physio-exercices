@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 30,
+  "count": 31,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -925,6 +925,37 @@
             "images/flat/rotation-thoracique-a-quatre-pattes-01.webp",
             "images/flat/rotation-thoracique-a-quatre-pattes-02.webp",
             "images/flat/rotation-thoracique-a-quatre-pattes-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rotation-thoracique-assise",
+      "name_fr": "Rotation thoracique assise",
+      "name_en": "Seated Thoracic Rotation",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "obliques",
+        "erector_spinae"
+      ],
+      "instructions_fr": [
+        "Assis, croisez les bras et tournez doucement le thorax d’un côté en gardant le bassin face à l’avant, puis revenez au centre.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit with your arms crossed and gently rotate your upper trunk to one side while keeping your pelvis facing forward, then return to center.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/rotation-thoracique-assise-01.webp",
+          "frames": [
+            "images/flat/rotation-thoracique-assise-01.webp",
+            "images/flat/rotation-thoracique-assise-02.webp",
+            "images/flat/rotation-thoracique-assise-03.webp"
           ]
         }
       }

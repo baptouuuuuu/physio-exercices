@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 30/97 (31 %) | `██████░░░░░░░░░░░░░░` |
+| Images créées | 31/97 (32 %) | `██████░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 30/97 (31 %) | `██████░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 31/97 (32 %) | `██████░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -40,7 +40,7 @@
 | 28 | [Extension thoracique sur dossier](templates/028-extension-thoracique-sur-dossier.json) | ✅ | ✅ | ✅ |
 | 29 | [Rotation thoracique en ouverture de livre](templates/029-rotation-thoracique-en-ouverture-de-livre.json) | ✅ | ✅ | ✅ |
 | 30 | [Rotation thoracique à quatre pattes](templates/030-rotation-thoracique-a-quatre-pattes.json) | ✅ | ✅ | ✅ |
-| 31 | [Rotation thoracique assise](templates/031-rotation-thoracique-assise.json) | ⬜ | ✅ | ⬜ |
+| 31 | [Rotation thoracique assise](templates/031-rotation-thoracique-assise.json) | ✅ | ✅ | ✅ |
 | 32 | [Maintien postural contre un mur](templates/032-maintien-postural-contre-un-mur.json) | ⬜ | ✅ | ⬜ |
 | 33 | [Isométrie de flexion du poignet](templates/033-isometrie-de-flexion-du-poignet.json) | ⬜ | ✅ | ⬜ |
 | 34 | [Isométrie d’extension du poignet](templates/034-isometrie-d-extension-du-poignet.json) | ⬜ | ✅ | ⬜ |
