@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 33,
+  "count": 34,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1017,6 +1017,36 @@
             "images/flat/isometrie-de-flexion-du-poignet-01.webp",
             "images/flat/isometrie-de-flexion-du-poignet-02.webp",
             "images/flat/isometrie-de-flexion-du-poignet-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-d-extension-du-poignet",
+      "name_fr": "Isométrie d’extension du poignet",
+      "name_en": "Isometric Wrist Extension",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "wrist_extensors"
+      ],
+      "instructions_fr": [
+        "Avant-bras posé paume vers le bas, tentez de relever le poignet contre la résistance de l’autre main sans mouvement visible.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Rest your forearm palm-down and try to lift your wrist against the other hand without visible movement.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-d-extension-du-poignet-01.webp",
+          "frames": [
+            "images/flat/isometrie-d-extension-du-poignet-01.webp",
+            "images/flat/isometrie-d-extension-du-poignet-02.webp",
+            "images/flat/isometrie-d-extension-du-poignet-03.webp"
           ]
         }
       }
