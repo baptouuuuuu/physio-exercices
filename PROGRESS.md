@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 24/97 (25 %) | `█████░░░░░░░░░░░░░░░` |
+| Images créées | 25/97 (26 %) | `█████░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 24/97 (25 %) | `█████░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 25/97 (26 %) | `█████░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -34,7 +34,7 @@
 | 22 | [Rétraction cervicale du menton](templates/022-retraction-cervicale-du-menton.json) | ✅ | ✅ | ✅ |
 | 23 | [Rotation active cervicale assise](templates/023-rotation-active-cervicale-assise.json) | ✅ | ✅ | ✅ |
 | 24 | [Inclinaison latérale cervicale assise](templates/024-inclinaison-laterale-cervicale-assise.json) | ✅ | ✅ | ✅ |
-| 25 | [Isométrie de flexion cervicale](templates/025-isometrie-de-flexion-cervicale.json) | ⬜ | ✅ | ⬜ |
+| 25 | [Isométrie de flexion cervicale](templates/025-isometrie-de-flexion-cervicale.json) | ✅ | ✅ | ✅ |
 | 26 | [Isométrie d’extension cervicale](templates/026-isometrie-d-extension-cervicale.json) | ⬜ | ✅ | ⬜ |
 | 27 | [Isométrie d’inclinaison latérale cervicale](templates/027-isometrie-d-inclinaison-laterale-cervicale.json) | ⬜ | ✅ | ⬜ |
 | 28 | [Extension thoracique sur dossier](templates/028-extension-thoracique-sur-dossier.json) | ⬜ | ✅ | ⬜ |

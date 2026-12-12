@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 24,
+  "count": 25,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -740,6 +740,37 @@
             "images/flat/inclinaison-laterale-cervicale-assise-01.webp",
             "images/flat/inclinaison-laterale-cervicale-assise-02.webp",
             "images/flat/inclinaison-laterale-cervicale-assise-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-de-flexion-cervicale",
+      "name_fr": "Isométrie de flexion cervicale",
+      "name_en": "Isometric Neck Flexion",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "sternocleidomastoid",
+        "deep_cervical_flexors"
+      ],
+      "instructions_fr": [
+        "Posez la paume sur le front et poussez très légèrement la tête contre la main sans mouvement, en gardant le regard horizontal.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Place your palm on your forehead and gently press your head into your hand without movement, keeping your gaze level.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-de-flexion-cervicale-01.webp",
+          "frames": [
+            "images/flat/isometrie-de-flexion-cervicale-01.webp",
+            "images/flat/isometrie-de-flexion-cervicale-02.webp",
+            "images/flat/isometrie-de-flexion-cervicale-03.webp"
           ]
         }
       }
