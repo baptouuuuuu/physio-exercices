@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 20/97 (21 %) | `████░░░░░░░░░░░░░░░░` |
+| Images créées | 21/97 (22 %) | `████░░░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 20/97 (21 %) | `████░░░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 21/97 (22 %) | `████░░░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -30,7 +30,7 @@
 | 18 | [Élévation en T sur le ventre](templates/018-elevation-en-t-sur-le-ventre.json) | ✅ | ✅ | ✅ |
 | 19 | [Rotation externe d’épaule couché sur le côté](templates/019-rotation-externe-d-epaule-couche-sur-le-cote.json) | ✅ | ✅ | ✅ |
 | 20 | [Extension d’épaule avec élastique](templates/020-extension-d-epaule-avec-elastique.json) | ✅ | ✅ | ✅ |
-| 21 | [Ange au mur](templates/021-ange-au-mur.json) | ⬜ | ✅ | ⬜ |
+| 21 | [Ange au mur](templates/021-ange-au-mur.json) | ✅ | ✅ | ✅ |
 | 22 | [Rétraction cervicale du menton](templates/022-retraction-cervicale-du-menton.json) | ⬜ | ✅ | ⬜ |
 | 23 | [Rotation active cervicale assise](templates/023-rotation-active-cervicale-assise.json) | ⬜ | ✅ | ⬜ |
 | 24 | [Inclinaison latérale cervicale assise](templates/024-inclinaison-laterale-cervicale-assise.json) | ⬜ | ✅ | ⬜ |
