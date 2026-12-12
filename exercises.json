@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 35,
+  "count": 36,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1077,6 +1077,37 @@
             "images/flat/flexion-excentrique-du-poignet-avec-haltere-01.webp",
             "images/flat/flexion-excentrique-du-poignet-avec-haltere-02.webp",
             "images/flat/flexion-excentrique-du-poignet-avec-haltere-03.webp"
+          ]
+        }
+      },
+      "equipment": "dumbbell"
+    },
+    {
+      "id": "extension-excentrique-du-poignet-avec-haltere",
+      "name_fr": "Extension excentrique du poignet avec haltère",
+      "name_en": "Eccentric Wrist Extension with Dumbbell",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "wrist_extensors"
+      ],
+      "instructions_fr": [
+        "Avant-bras soutenu paume vers le bas, abaissez lentement le poignet tenant un haltère léger; aidez-le à remonter avec l’autre main.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Support your forearm palm-down and slowly lower the hand holding a light dumbbell; use your other hand to help lift it again.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/extension-excentrique-du-poignet-avec-haltere-01.webp",
+          "frames": [
+            "images/flat/extension-excentrique-du-poignet-avec-haltere-01.webp",
+            "images/flat/extension-excentrique-du-poignet-avec-haltere-02.webp",
+            "images/flat/extension-excentrique-du-poignet-avec-haltere-03.webp"
           ]
         }
       },
