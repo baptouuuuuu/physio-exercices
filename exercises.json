@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 26,
+  "count": 27,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -802,6 +802,37 @@
             "images/flat/isometrie-d-extension-cervicale-01.webp",
             "images/flat/isometrie-d-extension-cervicale-02.webp",
             "images/flat/isometrie-d-extension-cervicale-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "isometrie-d-inclinaison-laterale-cervicale",
+      "name_fr": "Isométrie d’inclinaison latérale cervicale",
+      "name_en": "Isometric Neck Side Bend",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "scalenes",
+        "sternocleidomastoid"
+      ],
+      "instructions_fr": [
+        "Posez la paume sur la tempe et poussez doucement la tête contre la main sans l’incliner ni la faire tourner.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Place your palm against your temple and gently press your head into your hand without tilting or turning it.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/isometrie-d-inclinaison-laterale-cervicale-01.webp",
+          "frames": [
+            "images/flat/isometrie-d-inclinaison-laterale-cervicale-01.webp",
+            "images/flat/isometrie-d-inclinaison-laterale-cervicale-02.webp",
+            "images/flat/isometrie-d-inclinaison-laterale-cervicale-03.webp"
           ]
         }
       }
