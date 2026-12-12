@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 23,
+  "count": 24,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -709,6 +709,37 @@
             "images/flat/rotation-active-cervicale-assise-01.webp",
             "images/flat/rotation-active-cervicale-assise-02.webp",
             "images/flat/rotation-active-cervicale-assise-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "inclinaison-laterale-cervicale-assise",
+      "name_fr": "Inclinaison latérale cervicale assise",
+      "name_en": "Seated Neck Side Bend",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "scalenes",
+        "sternocleidomastoid"
+      ],
+      "instructions_fr": [
+        "Assis, inclinez doucement l’oreille vers l’épaule sans hausser cette épaule ni tourner la tête, puis revenez au centre.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit upright and gently bring one ear toward the same-side shoulder without shrugging or turning your head, then return to center.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/inclinaison-laterale-cervicale-assise-01.webp",
+          "frames": [
+            "images/flat/inclinaison-laterale-cervicale-assise-01.webp",
+            "images/flat/inclinaison-laterale-cervicale-assise-02.webp",
+            "images/flat/inclinaison-laterale-cervicale-assise-03.webp"
           ]
         }
       }
