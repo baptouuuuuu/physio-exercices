@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 29,
+  "count": 30,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -894,6 +894,37 @@
             "images/flat/rotation-thoracique-en-ouverture-de-livre-01.webp",
             "images/flat/rotation-thoracique-en-ouverture-de-livre-02.webp",
             "images/flat/rotation-thoracique-en-ouverture-de-livre-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rotation-thoracique-a-quatre-pattes",
+      "name_fr": "Rotation thoracique à quatre pattes",
+      "name_en": "Quadruped Thoracic Rotation",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "obliques",
+        "erector_spinae"
+      ],
+      "instructions_fr": [
+        "À quatre pattes, placez une main derrière la tête et tournez doucement le thorax pour orienter le coude vers le plafond, puis revenez.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "On hands and knees, place one hand behind your head and gently rotate your upper trunk to point your elbow toward the ceiling, then return.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/rotation-thoracique-a-quatre-pattes-01.webp",
+          "frames": [
+            "images/flat/rotation-thoracique-a-quatre-pattes-01.webp",
+            "images/flat/rotation-thoracique-a-quatre-pattes-02.webp",
+            "images/flat/rotation-thoracique-a-quatre-pattes-03.webp"
           ]
         }
       }
