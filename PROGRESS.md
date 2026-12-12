@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 28/97 (29 %) | `██████░░░░░░░░░░░░░░` |
+| Images créées | 29/97 (30 %) | `██████░░░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 28/97 (29 %) | `██████░░░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 29/97 (30 %) | `██████░░░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -38,7 +38,7 @@
 | 26 | [Isométrie d’extension cervicale](templates/026-isometrie-d-extension-cervicale.json) | ✅ | ✅ | ✅ |
 | 27 | [Isométrie d’inclinaison latérale cervicale](templates/027-isometrie-d-inclinaison-laterale-cervicale.json) | ✅ | ✅ | ✅ |
 | 28 | [Extension thoracique sur dossier](templates/028-extension-thoracique-sur-dossier.json) | ✅ | ✅ | ✅ |
-| 29 | [Rotation thoracique en ouverture de livre](templates/029-rotation-thoracique-en-ouverture-de-livre.json) | ⬜ | ✅ | ⬜ |
+| 29 | [Rotation thoracique en ouverture de livre](templates/029-rotation-thoracique-en-ouverture-de-livre.json) | ✅ | ✅ | ✅ |
 | 30 | [Rotation thoracique à quatre pattes](templates/030-rotation-thoracique-a-quatre-pattes.json) | ⬜ | ✅ | ⬜ |
 | 31 | [Rotation thoracique assise](templates/031-rotation-thoracique-assise.json) | ⬜ | ✅ | ⬜ |
 | 32 | [Maintien postural contre un mur](templates/032-maintien-postural-contre-un-mur.json) | ⬜ | ✅ | ⬜ |

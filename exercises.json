@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 28,
+  "count": 29,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -863,6 +863,37 @@
             "images/flat/extension-thoracique-sur-dossier-01.webp",
             "images/flat/extension-thoracique-sur-dossier-02.webp",
             "images/flat/extension-thoracique-sur-dossier-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rotation-thoracique-en-ouverture-de-livre",
+      "name_fr": "Rotation thoracique en ouverture de livre",
+      "name_en": "Side-Lying Open Book Stretch",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "obliques",
+        "erector_spinae"
+      ],
+      "instructions_fr": [
+        "Couché sur le côté, gardez les genoux fléchis l’un sur l’autre et ouvrez le bras supérieur vers l’arrière en laissant le thorax tourner.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Lie on your side with your knees bent and stacked; open your top arm backward, allowing your upper trunk to rotate.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/rotation-thoracique-en-ouverture-de-livre-01.webp",
+          "frames": [
+            "images/flat/rotation-thoracique-en-ouverture-de-livre-01.webp",
+            "images/flat/rotation-thoracique-en-ouverture-de-livre-02.webp",
+            "images/flat/rotation-thoracique-en-ouverture-de-livre-03.webp"
           ]
         }
       }
