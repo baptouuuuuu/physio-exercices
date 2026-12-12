@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 21,
+  "count": 22,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -648,6 +648,36 @@
             "images/flat/ange-au-mur-01.webp",
             "images/flat/ange-au-mur-02.webp",
             "images/flat/ange-au-mur-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "retraction-cervicale-du-menton",
+      "name_fr": "Rétraction cervicale du menton",
+      "name_en": "Chin Tuck",
+      "category": "strength",
+      "body_part": "back",
+      "primary_muscles": [
+        "deep_cervical_flexors"
+      ],
+      "instructions_fr": [
+        "Assis ou debout, regardez droit devant et reculez doucement le menton comme pour faire un double menton, sans incliner la tête.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Sit or stand looking straight ahead; gently draw your chin straight back as if making a double chin, without tilting your head.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/retraction-cervicale-du-menton-01.webp",
+          "frames": [
+            "images/flat/retraction-cervicale-du-menton-01.webp",
+            "images/flat/retraction-cervicale-du-menton-02.webp",
+            "images/flat/retraction-cervicale-du-menton-03.webp"
           ]
         }
       }
