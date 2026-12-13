@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 38/97 (39 %) | `████████░░░░░░░░░░░░` |
+| Images créées | 39/97 (40 %) | `████████░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 38/97 (39 %) | `████████░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 39/97 (40 %) | `████████░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -48,7 +48,7 @@
 | 36 | [Extension excentrique du poignet avec haltère](templates/036-extension-excentrique-du-poignet-avec-haltere.json) | ✅ | ✅ | ✅ |
 | 37 | [Pronation-supination de l’avant-bras](templates/037-pronation-supination-de-l-avant-bras.json) | ✅ | ✅ | ✅ |
 | 38 | [Déviation radiale et ulnaire du poignet](templates/038-deviation-radiale-et-ulnaire-du-poignet.json) | ✅ | ✅ | ✅ |
-| 39 | [Glissements tendineux des doigts](templates/039-glissements-tendineux-des-doigts.json) | ⬜ | ✅ | ⬜ |
+| 39 | [Glissements tendineux des doigts](templates/039-glissements-tendineux-des-doigts.json) | ✅ | ✅ | ✅ |
 | 40 | [Opposition du pouce](templates/040-opposition-du-pouce.json) | ⬜ | ✅ | ⬜ |
 | 41 | [Écartement des doigts avec élastique](templates/041-ecartement-des-doigts-avec-elastique.json) | ⬜ | ✅ | ⬜ |
 | 42 | [Préhension douce d’une balle souple](templates/042-prehension-douce-d-une-balle-souple.json) | ⬜ | ✅ | ⬜ |
