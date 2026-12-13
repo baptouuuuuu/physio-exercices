@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 37,
+  "count": 38,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1140,6 +1140,37 @@
             "images/flat/pronation-supination-de-l-avant-bras-01.webp",
             "images/flat/pronation-supination-de-l-avant-bras-02.webp",
             "images/flat/pronation-supination-de-l-avant-bras-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "deviation-radiale-et-ulnaire-du-poignet",
+      "name_fr": "Déviation radiale et ulnaire du poignet",
+      "name_en": "Radial and Ulnar Wrist Deviation",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "wrist_extensors",
+        "wrist_flexors"
+      ],
+      "instructions_fr": [
+        "Avant-bras posé et main dépassant du bord, inclinez le poignet vers le pouce puis vers l’auriculaire sans tourner l’avant-bras.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Rest your forearm with your hand beyond the edge; tilt your wrist toward your thumb and then your little finger without rotating your forearm.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/deviation-radiale-et-ulnaire-du-poignet-01.webp",
+          "frames": [
+            "images/flat/deviation-radiale-et-ulnaire-du-poignet-01.webp",
+            "images/flat/deviation-radiale-et-ulnaire-du-poignet-02.webp",
+            "images/flat/deviation-radiale-et-ulnaire-du-poignet-03.webp"
           ]
         }
       }
