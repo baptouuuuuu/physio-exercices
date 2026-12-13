@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 36,
+  "count": 37,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1112,6 +1112,37 @@
         }
       },
       "equipment": "dumbbell"
+    },
+    {
+      "id": "pronation-supination-de-l-avant-bras",
+      "name_fr": "Pronation-supination de l’avant-bras",
+      "name_en": "Forearm Pronation and Supination",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "pronator_teres",
+        "supinator"
+      ],
+      "instructions_fr": [
+        "Coude plié près du corps, tournez lentement l’avant-bras pour orienter la paume vers le haut puis vers le bas sans déplacer le coude.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Keep your elbow bent by your side and slowly rotate your forearm to turn your palm up and then down without moving your elbow.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/pronation-supination-de-l-avant-bras-01.webp",
+          "frames": [
+            "images/flat/pronation-supination-de-l-avant-bras-01.webp",
+            "images/flat/pronation-supination-de-l-avant-bras-02.webp",
+            "images/flat/pronation-supination-de-l-avant-bras-03.webp"
+          ]
+        }
+      }
     }
   ]
 }
