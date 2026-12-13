@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 37/97 (38 %) | `████████░░░░░░░░░░░░` |
+| Images créées | 38/97 (39 %) | `████████░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 37/97 (38 %) | `████████░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 38/97 (39 %) | `████████░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -47,7 +47,7 @@
 | 35 | [Flexion excentrique du poignet avec haltère](templates/035-flexion-excentrique-du-poignet-avec-haltere.json) | ✅ | ✅ | ✅ |
 | 36 | [Extension excentrique du poignet avec haltère](templates/036-extension-excentrique-du-poignet-avec-haltere.json) | ✅ | ✅ | ✅ |
 | 37 | [Pronation-supination de l’avant-bras](templates/037-pronation-supination-de-l-avant-bras.json) | ✅ | ✅ | ✅ |
-| 38 | [Déviation radiale et ulnaire du poignet](templates/038-deviation-radiale-et-ulnaire-du-poignet.json) | ⬜ | ✅ | ⬜ |
+| 38 | [Déviation radiale et ulnaire du poignet](templates/038-deviation-radiale-et-ulnaire-du-poignet.json) | ✅ | ✅ | ✅ |
 | 39 | [Glissements tendineux des doigts](templates/039-glissements-tendineux-des-doigts.json) | ⬜ | ✅ | ⬜ |
 | 40 | [Opposition du pouce](templates/040-opposition-du-pouce.json) | ⬜ | ✅ | ⬜ |
 | 41 | [Écartement des doigts avec élastique](templates/041-ecartement-des-doigts-avec-elastique.json) | ⬜ | ✅ | ⬜ |
