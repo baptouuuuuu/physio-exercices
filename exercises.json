@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 38,
+  "count": 39,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1171,6 +1171,36 @@
             "images/flat/deviation-radiale-et-ulnaire-du-poignet-01.webp",
             "images/flat/deviation-radiale-et-ulnaire-du-poignet-02.webp",
             "images/flat/deviation-radiale-et-ulnaire-du-poignet-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glissements-tendineux-des-doigts",
+      "name_fr": "Glissements tendineux des doigts",
+      "name_en": "Finger Tendon Glides",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "flexor_digitorum"
+      ],
+      "instructions_fr": [
+        "Gardez le poignet droit et enchaînez lentement la main ouverte, le crochet des doigts puis le poing souple, sans serrer.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Keep your wrist straight and slowly move from an open hand to a hook fist and then a gentle fist without squeezing.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/glissements-tendineux-des-doigts-01.webp",
+          "frames": [
+            "images/flat/glissements-tendineux-des-doigts-01.webp",
+            "images/flat/glissements-tendineux-des-doigts-02.webp",
+            "images/flat/glissements-tendineux-des-doigts-03.webp"
           ]
         }
       }
