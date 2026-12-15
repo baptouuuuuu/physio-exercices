@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 39,
+  "count": 40,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1201,6 +1201,36 @@
             "images/flat/glissements-tendineux-des-doigts-01.webp",
             "images/flat/glissements-tendineux-des-doigts-02.webp",
             "images/flat/glissements-tendineux-des-doigts-03.webp"
+          ]
+        }
+      }
+    },
+    {
+      "id": "opposition-du-pouce",
+      "name_fr": "Opposition du pouce",
+      "name_en": "Thumb Opposition",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "thenar_muscles"
+      ],
+      "instructions_fr": [
+        "Touchez successivement du pouce la pulpe de chaque doigt, puis revenez en ouvrant la main sans forcer.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Touch your thumb to the tip of each finger in turn, then return by opening your hand without forcing the movement.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/opposition-du-pouce-01.webp",
+          "frames": [
+            "images/flat/opposition-du-pouce-01.webp",
+            "images/flat/opposition-du-pouce-02.webp",
+            "images/flat/opposition-du-pouce-03.webp"
           ]
         }
       }
