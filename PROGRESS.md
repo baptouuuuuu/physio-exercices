@@ -4,9 +4,9 @@
 
 | Étape | Avancement | |
 |---|---|---|
-| Images créées | 40/97 (41 %) | `████████░░░░░░░░░░░░` |
+| Images créées | 41/97 (42 %) | `████████░░░░░░░░░░░░` |
 | Fiches rédigées | 97/97 (100 %) | `████████████████████` |
-| Publiés dans `exercises.json` | 40/97 (41 %) | `████████░░░░░░░░░░░░` |
+| Publiés dans `exercises.json` | 41/97 (42 %) | `████████░░░░░░░░░░░░` |
 
 | N° | Exercice | Image | Fiche | Publié |
 |---:|---|:---:|:---:|:---:|
@@ -50,7 +50,7 @@
 | 38 | [Déviation radiale et ulnaire du poignet](templates/038-deviation-radiale-et-ulnaire-du-poignet.json) | ✅ | ✅ | ✅ |
 | 39 | [Glissements tendineux des doigts](templates/039-glissements-tendineux-des-doigts.json) | ✅ | ✅ | ✅ |
 | 40 | [Opposition du pouce](templates/040-opposition-du-pouce.json) | ✅ | ✅ | ✅ |
-| 41 | [Écartement des doigts avec élastique](templates/041-ecartement-des-doigts-avec-elastique.json) | ⬜ | ✅ | ⬜ |
+| 41 | [Écartement des doigts avec élastique](templates/041-ecartement-des-doigts-avec-elastique.json) | ✅ | ✅ | ✅ |
 | 42 | [Préhension douce d’une balle souple](templates/042-prehension-douce-d-une-balle-souple.json) | ⬜ | ✅ | ⬜ |
 | 43 | [Pince latérale isométrique](templates/043-pince-laterale-isometrique.json) | ⬜ | ✅ | ⬜ |
 | 44 | [Isométrie de flexion du coude](templates/044-isometrie-de-flexion-du-coude.json) | ⬜ | ✅ | ⬜ |

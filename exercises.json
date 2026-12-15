@@ -1,7 +1,7 @@
 {
   "name": "Physio Exercices",
   "schema_version": 3,
-  "count": 40,
+  "count": 41,
   "exercises": [
     {
       "id": "pendulaire-d-epaule",
@@ -1234,6 +1234,38 @@
           ]
         }
       }
+    },
+    {
+      "id": "ecartement-des-doigts-avec-elastique",
+      "name_fr": "Écartement des doigts avec élastique",
+      "name_en": "Finger Spreading with Elastic Band",
+      "category": "strength",
+      "body_part": "lower_arms",
+      "primary_muscles": [
+        "interossei",
+        "lumbricals"
+      ],
+      "instructions_fr": [
+        "Placez une petite boucle autour des doigts et écartez-les lentement contre sa résistance, puis rapprochez-les avec contrôle.",
+        "Gardez une posture confortable et contrôlez le geste, sans élan ni compensation du tronc.",
+        "Respirez normalement, relâchez ou revenez lentement; arrêtez en cas de douleur inhabituelle et suivez les consignes de votre professionnel de santé."
+      ],
+      "instructions_en": [
+        "Place a small loop around your fingers and slowly spread them against its resistance, then bring them together with control.",
+        "Keep a comfortable posture and control the action without momentum or trunk compensation.",
+        "Breathe normally and release or return slowly; stop if you feel unusual pain and follow your health professional’s guidance."
+      ],
+      "images": {
+        "flat": {
+          "main": "images/flat/ecartement-des-doigts-avec-elastique-01.webp",
+          "frames": [
+            "images/flat/ecartement-des-doigts-avec-elastique-01.webp",
+            "images/flat/ecartement-des-doigts-avec-elastique-02.webp",
+            "images/flat/ecartement-des-doigts-avec-elastique-03.webp"
+          ]
+        }
+      },
+      "equipment": "band"
     }
   ]
 }
